@@ -2,6 +2,7 @@
 
 Opgesteld uit ±55 eigen spreekscripts (±20 goedgekeurd door de klant), 23/11/2026. Geanonimiseerd: [klant], [naam],
 [gemeente], [bedrag]. Bij verschil tussen deze gids en de eigen vorige scripts van een klant: volg die van de klant.
+Voorbeeldvideo's die het team goed vindt (tekst en shots): `referenties.md`.
 
 ## 1. Soorten scripts
 

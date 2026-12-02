@@ -28,7 +28,7 @@ testklant of inactieve klant): vind je niets, probeer dan `get_client_overview` 
 van het portaal (die zoekt in alle klanten en geeft het klant-ID). Vraag alleen wat ontbreekt, in één bericht:
 - **Onderwerp**: waarover gaat de advertentie?
 - **Locatie**: waar wordt er gefilmd, en wat is daar te zien en te doen (stelling, oude dakbedekking, isolatie leggen,
-  toonzaal)? Dat bepaalt de filminstructies en de b-roll.
+  toonzaal)? Is er een drone, een kraan, is het team aanwezig? Dat bepaalt de filminstructies en de b-roll.
 - **Aantal**: altijd **3 scripts met elk 2 hooks**, tenzij de gebruiker in de aanvraag uitdrukkelijk iets anders vraagt.
   Vraag het niet en stel het niet voor als keuze. Elk van de 3 scripts heeft een andere invalshoek.
 - **Lengte**: standaard ±35 seconden; volg een andere lengte als de gebruiker die vraagt.
@@ -63,6 +63,9 @@ script). De gebruiker kiest de 3 (of combineert).
 ### 5. Het script
 **Lees eerst `references/stijl.md`** (zo schrijft Revenue Lab: soorten scripts, hooks, toon, wat niet voorkomt) en
 vertrek van de vorige scripts van de klant uit stap 3. Bij 3 scripts: drie verschillende soorten uit de stijlgids.
+**Lees ook `references/referenties.md`**: video's die het team goed vindt qua tekst en shots (bv. R1, een werfvideo
+waarin de spreker vertelt en zijn stem doorloopt over drone, werkshots, close-ups en een eindshot met het team). Schrijf
+en regisseer in die stijl, vooral als er op een werf gefilmd wordt; de hookregels en de feitenregels blijven gelden.
 Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take één regel **Filmen**. Geen
 montage-instructies en geen visuele hook.
 
