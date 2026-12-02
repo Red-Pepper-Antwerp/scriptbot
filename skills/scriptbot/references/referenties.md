@@ -37,7 +37,8 @@ een paar keer zelf in beeld; de rest van de tijd loopt zijn stem door over beeld
 
 - **Spreker weinig in beeld, stem loopt door**: spreker alleen bij de opening, één keer in het midden en op het einde.
   Al de rest is b-roll onder de stem (spreker op voice-over).
-- **Elke 2-3 s een ander beeld**, en elk beeld toont wat er op dat moment gezegd wordt.
+- **Elke 2-3 s een ander beeld** in de montage, en elk beeld toont wat er op dat moment gezegd wordt. Filmen blijft
+  ±5 s per shot (zie `SKILL.md`), zodat er ruimte is om te knippen.
 - **Afwisselen van groot naar klein**: drone (schaal) → wijd werkshot → close-up → macro van het materiaal.
 - **Drone** voor de schaal van de werf (als er een drone is; vraag het).
 - **Mensen aan het werk**, met de handen en het gereedschap in beeld (branden, rol uitrollen, naad aandrukken).
