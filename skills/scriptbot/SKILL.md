@@ -72,6 +72,13 @@ montage-instructies en geen visuele hook.
 Elk script heeft altijd:
 - **2 hooks.** In **één van de twee** zit "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"). De hook mag met
   andere woorden beginnen, bv. "Wat kost een nieuw plat dak nu eigenlijk? Bereken het in 2 minuten."
+- **Beide hooks sluiten perfect aan op T1.** Elke hook wordt een aparte video met dezelfde body: lees H1 + T1 en H2 + T1
+  hardop na elkaar. T1 moet op allebei het logische antwoord of vervolg zijn. Verwijst T1 terug ("Dat hangt af van…"),
+  dan moet "dat" in **beide** hooks naar hetzelfde wijzen. Eindigt een hook op "bereken het in 2 minuten", zet de
+  vraag waarop T1 antwoordt **na** die zin, of begin met "Bereken in 2 minuten wat …" en eindig op de vraag. Bv.
+  T1 "Dat hangt vooral af van één ding: …": H1 "Is een thuisbatterij nu echt de moeite?" en H2 "Bereken in 2 minuten
+  wat een thuisbatterij kost. Maar is ze voor jou ook de moeite?" Niet: H2 "Twijfel je over een batterij? Bereken in
+  2 minuten wat ze kost." (T1 antwoordt dan op niets). Past T1 niet op beide, herschrijf de hook of T1.
 - **De vaste calculatorbody**, vlak voor de CTA. Heeft de klant een eigen calculatortekst in een goedgekeurd script uit
   stap 3 (`klantakkoord: true` of status goedgekeurd), neem die **letterlijk** over. Anders deze, met het product van de
   klant ingevuld:
@@ -93,12 +100,12 @@ Elk script heeft altijd:
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
-2. Zit "in 2 minuten" in één van de twee hooks?
+2. Zit "in 2 minuten" in één van de twee hooks? En sluiten H1 + T1 én H2 + T1 allebei vlot aan (hardop gelezen)?
 3. Staat de calculatorbody erin, vlak voor de CTA?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
 
 Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met Filmen · een tabel Take | Tekst | Filmen · de
-feiten · de controleregel ("Nieuw ✓ · 2 minuten in H2 ✓ · calculatorbody ✓ · filmen ✓"). Onder alle scripts samen: de
+feiten · de controleregel ("Nieuw ✓ · 2 minuten in H2 ✓ · hooks sluiten aan ✓ · calculatorbody ✓ · filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje.
 
 Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").
