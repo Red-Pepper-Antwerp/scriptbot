@@ -25,8 +25,8 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 - 6-20 woorden, gemiddeld ±13. Visuele titel ±6 woorden.
 - De vraag die de klant zelf stelt, met het product of de werken in de zin. Nieuwsgierig en concreet.
 - Vaste kleur: "nu eigenlijk", "nu echt", "op 2 minuten", "even".
-- Beide hooks openen dezelfde body: de laatste zin van elke hook moet de vraag of de stelling zijn waarop T1
-  antwoordt. Lees H1 + T1 en H2 + T1 hardop; klinkt één van de twee als een sprong, herschrijf.
+- Beide hooks openen dezelfde body. Lees H1 + T1 en H2 + T1 hardop; klinkt één als een sprong, maak T1 zelfstandig
+  (eigen onderwerp, geen "dat" dat terugverwijst) in plaats van losse zinnen aan de hook te plakken.
 
 Voorbeelden (zoals echt gezegd):
 1. "Wat kost een volledige dakrenovatie nu eigenlijk? Bereken het op 2 minuten."

@@ -72,19 +72,21 @@ montage-instructies en geen visuele hook.
 Elk script heeft altijd:
 - **2 hooks.** In **één van de twee** zit "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"). De hook mag met
   andere woorden beginnen, bv. "Wat kost een nieuw plat dak nu eigenlijk? Bereken het in 2 minuten."
-- **Beide hooks sluiten perfect aan op T1.** Elke hook wordt een aparte video met dezelfde body: lees H1 + T1 en H2 + T1
-  hardop na elkaar. T1 moet op allebei het logische antwoord of vervolg zijn. Verwijst T1 terug ("Dat hangt af van…"),
-  dan moet "dat" in **beide** hooks naar hetzelfde wijzen. Eindigt een hook op "bereken het in 2 minuten", zet de
-  vraag waarop T1 antwoordt **na** die zin, of begin met "Bereken in 2 minuten wat …" en eindig op de vraag. Bv.
-  T1 "Dat hangt vooral af van één ding: …": H1 "Is een thuisbatterij nu echt de moeite?" en H2 "Bereken in 2 minuten
-  wat een thuisbatterij kost. Maar is ze voor jou ook de moeite?" Niet: H2 "Twijfel je over een batterij? Bereken in
-  2 minuten wat ze kost." (T1 antwoordt dan op niets). Past T1 niet op beide, herschrijf de hook of T1.
-- **De vaste calculatorbody**, vlak voor de CTA. Heeft de klant een eigen calculatortekst in een goedgekeurd script uit
-  stap 3 (`klantakkoord: true` of status goedgekeurd), neem die **letterlijk** over. Anders deze, met het product van de
-  klant ingevuld:
+- **Beide hooks sluiten aan op T1, zonder te forceren.** Elke hook wordt een aparte video met dezelfde body: lees
+  H1 + T1 en H2 + T1 hardop. Een hook blijft een natuurlijke vraag van 1 of 2 zinnen die bij elkaar horen; plak er
+  geen losse zinnen aan om de aansluiting te forceren. Pas liever **T1** aan: laat T1 op zichzelf staan (met een eigen
+  onderwerp, bv. "Een batterij bijplaatsen kan meestal, maar het hangt af van wat er nu al hangt.") in plaats van terug
+  te verwijzen met "dat", tenzij beide hooks eindigen op dezelfde vraag. Fout: "Wat kost een thuisbatterij bij je
+  bestaande zonnepanelen? Bereken het in 2 minuten. Vaak kan ze er gewoon bij." (drie losse zinnen).
+- **Het vaste slot: calculatorbody + CTA als één geheel**, achteraan elk script. Het is in alle scripts letterlijk
+  hetzelfde en wordt **één keer algemeen opgenomen**; zet dus **geen aparte CTA per script**. In de takes staat op die
+  plek alleen "Vast slot: calculatortekst + CTA". Toon het slot één keer bovenaan de oplevering, met de instructie dat
+  het voor alle scripts geldt. Heeft de klant een eigen calculatortekst of CTA in een goedgekeurd script uit stap 3
+  (`klantakkoord: true` of status goedgekeurd), neem die **letterlijk** over. Anders deze, met het product ingevuld:
   > Daarom hebben wij een gratis online calculator gemaakt. Je vult enkele gegevens in over jouw [product] en de werken
   > die je wil laten uitvoeren, en binnen 2 minuten krijg je al een eerste richtprijs. Zo weet je meteen met welk budget
-  > je ongeveer rekening moet houden.
+  > je ongeveer rekening moet houden. Benieuwd wat het voor jouw [product] kost? Klik hieronder en bereken het zelf.
+  De laatste take vóór het slot gaat over de prijs, zodat "Daarom…" logisch volgt.
 - **Feiten**: elk gebruikt feit met bron en datum.
 
 **Filmen: concreet, per hook en per take.** Kies één van vier:
@@ -95,17 +97,18 @@ Elk script heeft altijd:
   wat er gefilmd wordt, waar, en ±5 s. Bv. bij "de oude laag eraf, isolatie en een nieuwe dichting": "oude dakbedekking
   lostrekken (5 s) · isolatieplaat leggen (5 s) · dichting branden (5 s)". Nooit "sfeerbeelden", "b-roll van de werf" of
   stock. Alleen wat er op de locatie echt is; weet je het niet, vraag het.
-- **Niets filmen**: de calculatorbody (calculator over het scherm): "alleen een schone audiotake".
+- **Niets filmen** in de scripts voor het vaste slot: "algemene opname". Het slot zelf wordt één keer opgenomen (spreker
+  recht in de lens, wijst op het einde naar onder; de calculator komt over het scherm).
 
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
 2. Zit "in 2 minuten" in één van de twee hooks? En sluiten H1 + T1 én H2 + T1 allebei vlot aan (hardop gelezen)?
-3. Staat de calculatorbody erin, vlak voor de CTA?
+3. Staat het vaste slot (calculatorbody + CTA) achteraan, zonder aparte CTA per script?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
 
 Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met Filmen · een tabel Take | Tekst | Filmen · de
-feiten · de controleregel ("Nieuw ✓ · 2 minuten in H2 ✓ · hooks sluiten aan ✓ · calculatorbody ✓ · filmen ✓"). Onder alle scripts samen: de
+feiten · de controleregel ("Nieuw ✓ · 2 minuten in H2 ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje.
 
 Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").

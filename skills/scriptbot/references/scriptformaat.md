@@ -6,6 +6,9 @@ montage en geen visuele hook: dat doet de videobot zelf.
 ## Opbouw
 
 ```
+Bovenaan de oplevering, één keer: Vast slot voor alle scripts = calculatortekst + CTA (letterlijk),
+één keer algemeen opgenomen, achteraan in elke video. Geen aparte CTA per script.
+
 S<n> · <titel>
 Invalshoek: <één regel>
 
@@ -14,13 +17,12 @@ H2  <gesproken opening>      Filmen: …   ← in één van de twee: "bereken he
 
 T1  <zin>                    Filmen: …
 …
-calculatorbody               Filmen: niets, alleen een schone audiotake
-Tn  <CTA>                    Filmen: …
+Slot  vast slot: calculatortekst + CTA (zie bovenaan)   Filmen: niets, algemene opname
 
 Shootlijst per plek (alle scripts samen)
 
 Feiten: <feit> (<bron>, <datum>) · …
-Controle: Nieuw ✓ · 2 minuten in H<x> ✓ · calculatorbody ✓
+Controle: Nieuw ✓ · 2 minuten in H<x> ✓ · hooks sluiten aan ✓ · vast slot ✓
 ```
 
 Elke hook is een aparte video met dezelfde takes. Richtduur standaard ±35 s, of wat de gebruiker vraagt.
@@ -46,19 +48,16 @@ Invalshoek: de prijsvraag die elke eigenaar heeft
 | --- | --- | --- |
 | T1 | Bij ons begint een nieuw plat dak vanaf ongeveer 85 euro per vierkante meter. | Op het dak, recht in de lens. |
 | T2 | Daarin zit alles: de oude laag eraf, isolatie, en een nieuwe dichting. | B-roll: oude dakbedekking lostrekken (5 s) · isolatieplaat leggen (5 s) · dichting branden (5 s). |
-| T3 | Daarom hebben wij een gratis online calculator gemaakt. | Niets: alleen een schone audiotake (calculator over het scherm). |
-| T4 | Je vult enkele gegevens in over jouw dak en de werken die je wil laten uitvoeren, en binnen 2 minuten krijg je al een eerste richtprijs. | Idem. |
-| T5 | Zo weet je meteen met welk budget je ongeveer rekening moet houden. | Idem. |
-| T6 | Benieuwd wat jouw dak kost? Bereken het hieronder. | Op het dak, stapt naar de camera, wijst naar onder. |
+| Slot | Vast slot: calculatortekst + CTA (zie bovenaan). | Niets filmen: algemene opname. |
 
 Feiten: "vanaf ongeveer 85 euro per vierkante meter" (onboardingcall, 12/11)
-Controle: Nieuw ✓ · 2 minuten in H1 ✓ · calculatorbody ✓ · filmen ✓
+Controle: Nieuw ✓ · 2 minuten in H1 ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓
 
 **Shootlijst (werf)**
-1. Op het dak, recht in de lens: H1, T1, T6
+1. Op het dak, recht in de lens: H1, T1
 2. Bij de dakrand: H2
 3. B-roll: oude dakbedekking lostrekken · isolatieplaat leggen · dichting branden (elk ±5 s)
-4. Schone audiotake: T3-T5
+4. Vast slot (calculatortekst + CTA): één keer, voor alle scripts
 
 ## JSON voor `script_zetten`
 
@@ -75,12 +74,13 @@ Controle: Nieuw ✓ · 2 minuten in H1 ✓ · calculatorbody ✓ · filmen ✓
     { "id": "T2", "tekst": "Daarin zit alles: de oude laag eraf, isolatie, en een nieuwe dichting.",
       "filmen": { "plek": "op het dak", "actie": "alleen b-roll",
                   "extra_beeld": ["oude dakbedekking lostrekken (5 s)", "isolatieplaat leggen (5 s)", "dichting branden (5 s)"] } },
-    { "id": "T3", "tekst": "Daarom hebben wij een gratis online calculator gemaakt.",
-      "filmen": { "actie": "niets filmen: alleen een schone audiotake (calculator over het scherm)" } }
+    { "id": "Slot", "tekst": "Daarom hebben wij een gratis online calculator gemaakt. (… volledige calculatortekst …) Benieuwd wat jouw dak kost? Klik hieronder en bereken het zelf.",
+      "filmen": { "actie": "niets filmen: vast slot, één algemene opname voor alle scripts" } }
   ],
   "feiten": [
     { "tekst": "vanaf ongeveer 85 euro per vierkante meter", "bron": "onboardingcall", "datum": "2026-11-12", "take": "T1" }
   ]
 }
 ```
+In het portaal staat het vaste slot wel als laatste take in elk script (de klant leest de volledige tekst).
 `filmen` per hook en take: `plek`, `actie`, en bij b-roll `extra_beeld` (één shot per gezegd ding). Geen `montage`.
