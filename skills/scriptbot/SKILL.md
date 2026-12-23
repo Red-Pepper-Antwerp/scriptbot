@@ -56,8 +56,19 @@ goedkeurde en waarop hij opmerkingen gaf. **Gebruik nooit opnieuw een script, in
 licht herschreven), tenzij de gebruiker het vraagt (bv. "meer hooks op S2"). Leer uit de opmerkingen van de klant (toon,
 woorden die hij niet wil).
 
-### 4. Invalshoeken
-Stel 4 tot 6 invalshoeken voor, elk in één regel met het feit waarop ze steunt, en zeg welke 3 je aanraadt (één per
+### 4. Meestgestelde vragen en invalshoeken
+**Begin bij wat mensen echt vragen, niet bij een eigen idee.** Zoek per onderwerp de meestgestelde vragen van particulieren:
+- **Web**: Vlaamse en Belgische bronnen eerst (forums, FAQ-pagina's, Testaankoop, overheid, nieuws). Zoek ook de
+  zoeksuggesties van Google op ("is een thuisbatterij …", "kan je met airco …"). Zet geen klantnaam of klantgegevens in een
+  zoekopdracht.
+- **Klant**: vragen en bezwaren uit de gesprekken, mails en WhatsApp in Client Check.
+- **Resultaten**: `get_ad_report` op niveau `advertentie` voor deze klant. Welke advertenties gaven de goedkoopste leads en
+  afspraken? Zeg erbij dat dit leads meet en niet of mensen stoppen met scrollen.
+
+Toon een korte lijst van ±10 vragen met de herkomst (web, klant of allebei). Noem het geen rangorde als je geen zoekvolumes
+hebt. Een vraag hoeft **geen** antwoord van de klant te hebben om een hook te worden.
+
+Stel dan 4 tot 6 invalshoeken voor, elk in één regel met de vraag waarop ze steunt, en zeg welke 3 je aanraadt (één per
 script). De gebruiker kiest de 3 (of combineert).
 
 ### 5. Het script
@@ -70,8 +81,14 @@ Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take éé
 montage-instructies en geen visuele hook.
 
 Elk script heeft altijd:
-- **2 hooks.** In **één van de twee** zit "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"). De hook mag met
-  andere woorden beginnen, bv. "Wat kost een nieuw plat dak nu eigenlijk? Bereken het in 2 minuten."
+- **2 hooks: één prijsvraag en één twijfelvraag**, allebei uit de lijst van stap 4.
+  - **Prijsvraag**: wat het kost, met "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"), bv. "Wat kost een nieuw
+    plat dak nu eigenlijk? Bereken het in 2 minuten."
+  - **Twijfelvraag**: de vraag waar mensen van wakker liggen: geld verliezen, spijt, ongeloof, gedoe met de buren. Ze moet
+    doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Schrijf er minstens 5,
+    toon ze en raad de sterkste aan. Een brave of algemene vraag valt af.
+  - Een hook is een **vraag** en heeft geen feit nodig. Zit er wel een bewering, prijs of cijfer in, dan geldt de
+    feitenregel. De body belooft geen antwoord dat er niet is.
 - **Beide hooks sluiten aan op T1, zonder te forceren.** Elke hook wordt een aparte video met dezelfde body: lees
   H1 + T1 en H2 + T1 hardop. Een hook blijft een natuurlijke vraag van 1 of 2 zinnen die bij elkaar horen; plak er
   geen losse zinnen aan om de aansluiting te forceren. Pas liever **T1** aan: laat T1 op zichzelf staan (met een eigen
@@ -103,12 +120,13 @@ Elk script heeft altijd:
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
-2. Zit "in 2 minuten" in één van de twee hooks? En sluiten H1 + T1 én H2 + T1 allebei vlot aan (hardop gelezen)?
+2. Is er één prijsvraag met "in 2 minuten" en één twijfelvraag die doet stoppen met scrollen? En sluiten H1 + T1 én H2 + T1 allebei vlot aan (hardop gelezen)?
 3. Staat het vaste slot (calculatorbody + CTA) achteraan, zonder aparte CTA per script?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
 
 Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met Filmen · een tabel Take | Tekst | Filmen · de
-feiten · de controleregel ("Nieuw ✓ · 2 minuten in H2 ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓"). Onder alle scripts samen: de
+feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · hooks sluiten aan ✓ · vast slot ✓ ·
+filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje.
 
 Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").

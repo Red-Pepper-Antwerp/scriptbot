@@ -12,8 +12,8 @@ Bovenaan de oplevering, één keer: Vast slot voor alle scripts = calculatorteks
 S<n> · <titel>
 Invalshoek: <één regel>
 
-H1  <gesproken opening>      Filmen: …
-H2  <gesproken opening>      Filmen: …   ← in één van de twee: "bereken het in 2 minuten"
+H1  <prijsvraag>             Filmen: …   ← met "bereken het in 2 minuten"
+H2  <twijfelvraag>           Filmen: …   ← een veelgestelde vraag die doet stoppen met scrollen
 
 T1  <zin>                    Filmen: …
 …
@@ -22,7 +22,7 @@ Slot  vast slot: calculatortekst + CTA (zie bovenaan)   Filmen: niets, algemene 
 Shootlijst per plek (alle scripts samen)
 
 Feiten: <feit> (<bron>, <datum>) · …
-Controle: Nieuw ✓ · 2 minuten in H<x> ✓ · hooks sluiten aan ✓ · vast slot ✓
+Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · hooks sluiten aan ✓ · vast slot ✓
 ```
 
 Elke hook is een aparte video met dezelfde takes. Richtduur standaard ±35 s, of wat de gebruiker vraagt.
@@ -51,7 +51,7 @@ Invalshoek: de prijsvraag die elke eigenaar heeft
 | Slot | Vast slot: calculatortekst + CTA (zie bovenaan). | Niets filmen: algemene opname. |
 
 Feiten: "vanaf ongeveer 85 euro per vierkante meter" (onboardingcall, 12/11)
-Controle: Nieuw ✓ · 2 minuten in H1 ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓
+Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓
 
 **Shootlijst (werf)**
 1. Op het dak, recht in de lens: H1, T1

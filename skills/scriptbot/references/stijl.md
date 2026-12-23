@@ -20,6 +20,9 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 
 ## 2. Hooks
 
+- Per script **één prijsvraag en één twijfelvraag**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
+- Een twijfelvraag raakt geld, spijt, ongeloof of gedoe. Test: herkent iemand zijn eigen twijfel in de eerste 3 seconden?
+  Zo niet, schrijf een andere. "Gaan je buren klagen over je airco?" werkt, "Waarop let je bij een airco?" niet.
 - 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte of een kort antwoord. Andere vormen: bedrag als stelling,
   "Wist je dat…", waarschuwing ("Maak deze fout niet."), contrast ("X is één ding. Maar…").
 - 6-20 woorden, gemiddeld ±13. Visuele titel ±6 woorden.
