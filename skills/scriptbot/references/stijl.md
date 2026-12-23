@@ -8,13 +8,16 @@ Voorbeeldvideo's die het team goed vindt (tekst en shots): `referenties.md`.
 
 | Soort | Aandeel | Opbouw |
 | --- | --- | --- |
-| **Prijsvraag + calculator** | ±55% | 1. Hook: prijsvraag, of herkenbaar probleem + "bereken het op 2 minuten". 2. Intro (2-3 zinnen): "de prijs hangt af van…" (2-4 factoren). 3. De calculatortekst van de klant (±3 zinnen: gratis online calculator, gegevens invullen, binnen 2 minuten een eerste richtprijs, weten met welk budget je ongeveer rekening houdt). 4. CTA. |
-| **Vraag-antwoord / misverstand** | ±15% | 1. Vakvraag als hook ("Kan je…?", "Is … echt nodig?"). 2. Meteen een kort antwoord ("Nee." / "Niet noodzakelijk." / "Dat hangt af van…"). 3. Twee voorwaarden in spiegelbeeld ("Zit het nog goed vast? Dan… / Is het beschadigd? Dan…"). 4. Brug naar de prijs ("heeft natuurlijk ook invloed op de prijs"). 5. Calculator en CTA. |
+| **Prijsvraag + calculator** | ±55% | 1. Hook: prijsvraag, of herkenbaar probleem + "bereken het op 2 minuten". 2. Intro (2-3 zinnen): "de prijs hangt af van…" (2-4 factoren). 3. Korte oproep naar de calculator. |
+| **Vraag-antwoord / misverstand** | ±15% | 1. Vakvraag als hook ("Kan je…?", "Is … echt nodig?"). 2. Een lead die het antwoord nog openhoudt ("Dat hangt af van drie dingen…"). 3. Twee voorwaarden in spiegelbeeld ("Zit het nog goed vast? Dan… / Is het beschadigd? Dan…"). 4. Brug naar de prijs ("heeft natuurlijk ook invloed op de prijs"). 5. Calculator en CTA. |
 | **Prijsvoorbeeld / aanbod "vanaf"** | ±12% | 1. Het bedrag in de hook. 2. Wat je daarvoor krijgt, concreet. 3. "Uiteraard hangt de prijs voor jouw woning af van…". 4. Calculator of afspraak. |
 | **Cijfer- of nieuwshook** | ±8% | 1. "Wist je dat…" met een cijfer (met bron). 2. Wat dat betekent voor jou. 3. Calculator. 4. CTA. |
 | **Werfverhaal / bewoner aan het woord** | ±10% | 1. Hook. 2. Situeren ná de hook: "We zijn vandaag in [gemeente], bij een koppel waar we…". 3. De klant aan het woord. 4. Overgangszin. 5. Calculator en CTA. |
 | **Vacature** | ±5% | Tegendraadse hook ("Niet op zoek naar een nieuwe uitdaging? Perfect. Dat was ik ook niet."), persoonlijk verhaal in de ik-vorm, waarom hier, uitnodiging tot kennismaking. |
 | **Uitnodiging door de zaakvoerder** (organisch) | zeldzaam | "Hey, ik ben [naam] van [klant]." + persoonlijk detail, het probleem dat hij elke dag ziet, wat je krijgt ("geen verkoopspraatje"), warme uitnodiging. |
+
+De opbouw van de advertentiesoorten volgt altijd het schema met open loop uit SKILL.md, stap 5: de kolom hierboven zegt
+welke inhoud in de drie punten komt.
 
 Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag + calculator, vraag-antwoord, prijsvoorbeeld of werfverhaal), passend bij de feiten.
 
@@ -23,13 +26,13 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 - Per script **één prijsvraag en één twijfelvraag**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
 - Een twijfelvraag raakt geld, spijt, ongeloof of gedoe. Test: herkent iemand zijn eigen twijfel in de eerste 3 seconden?
   Zo niet, schrijf een andere. "Gaan je buren klagen over je airco?" werkt, "Waarop let je bij een airco?" niet.
-- 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte of een kort antwoord. Andere vormen: bedrag als stelling,
+- 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte. Andere vormen: bedrag als stelling,
   "Wist je dat…", waarschuwing ("Maak deze fout niet."), contrast ("X is één ding. Maar…").
 - 6-20 woorden, gemiddeld ±13. Visuele titel ±6 woorden.
 - De vraag die de klant zelf stelt, met het product of de werken in de zin. Nieuwsgierig en concreet.
 - Vaste kleur: "nu eigenlijk", "nu echt", "op 2 minuten", "even".
-- Beide hooks openen dezelfde body. Lees H1 + T1 en H2 + T1 hardop; klinkt één als een sprong, maak T1 zelfstandig
-  (eigen onderwerp, geen "dat" dat terugverwijst) in plaats van losse zinnen aan de hook te plakken.
+- Elke hook heeft een eigen lead die de vraag overneemt. Twee hooks delen alleen een body die op allebei antwoordt
+  (SKILL.md, stap 5).
 
 Voorbeelden (zoals echt gezegd):
 1. "Wat kost een volledige dakrenovatie nu eigenlijk? Bereken het op 2 minuten."
@@ -47,7 +50,7 @@ Voorbeelden (zoals echt gezegd):
 
 - Zinnen van 8-20 woorden, één gedachte per zin. Een opsomming van drie dingen in één zin ("de oppervlakte, de staat
   van je huidige dak en de isolatie").
-- Het antwoord meteen en eerlijk, vaak genuanceerd ("dat hangt af van…", "niet meteen…", "soms volstaat…"). Uitleggen als
+- Het antwoord valt in punt 3, niet vroeger. Het is eerlijk en vaak genuanceerd ("dat hangt af van…", "niet meteen…", "soms volstaat…"). Uitleggen als
   een vakman aan tafel, niet als een folder. Een vakterm krijgt meteen een korte uitleg.
 - Verbindingswoorden: "Maar", "Daarom", "Zo", "En", "Dus", "natuurlijk", "uiteraard".
 - Prijzen voorzichtig: "vanaf [bedrag]", "ongeveer", "een eerste richtprijs", "met welk budget je ongeveer rekening moet
@@ -58,6 +61,19 @@ Voorbeelden (zoals echt gezegd):
   - "Klik hieronder, vul je gegevens in en bereken in 2 minuten wat jouw plat dak ongeveer kost."
 - Altijd je/jij/jouw, nooit u. Verzorgde spreektaal met een lichte Vlaamse kleur ("op 2 minuten", "op voorhand",
   "eens", "even", "gewoon", "kijk even mee"). Losser ("hé", "goesting") alleen bij vacatures en organische posts.
+
+### Open loop: voorbeeld (uit het script voor een hellend dak, 3/12/2026)
+
+- **Hook**: "Twee offertes voor hetzelfde dak. De ene [bedrag], de andere duizenden euro's minder."
+- **Lead**: "Is de dure te duur? Niet altijd. Ik toon je de drie dingen die het verschil maken."
+- **Aanbod**: "Wil je je eigen prijs al weten? Onderaan staat onze calculator. Maar kijk eerst dit."
+- **Haakje op het einde van punt 2**: "En het derde kost het meest."
+
+Waarom zo, uit onze videoanalyses (november en december 2026):
+- 70 tot 75% is weg na 2 seconden: de vraag zit in de eerste zin.
+- Na 10 seconden kijkt nog 6 tot 10%, na 28 seconden nog 2 tot 5%: het aanbod komt dus voor seconde 10.
+- Een sterke hook zonder passend vervolg verliest de kijker toch: een video met 29% hook hield maar 23% vast omdat het
+  aanbod te laat kwam, een prijsvideo met 24% hook hield 43% vast.
 
 ## 4. Wat níet voorkomt
 
@@ -71,15 +87,15 @@ Voorbeelden (zoals echt gezegd):
 
 ## 5. Lengte
 
-Hook ±13 woorden (3-6 s). Body + einde ±80-110 woorden (uitleg-scripts tot ±130). Totaal ±95-125 woorden voor 35-45 s.
+Hook ±13 woorden (3 s). Het hele script ±95-110 woorden, hoogstens ±35 s.
 Sprekers zeggen het vaak iets korter dan het script.
 
 ## 6. Schrijfregels
 
-1. Open met de vraag die de klant zelf stelt, met het product of de werken erin (≤ 20 woorden), + een belofte of kort antwoord.
+1. Open met de vraag die de klant zelf stelt, met het product of de werken erin (≤ 20 woorden), gevolgd door een lead.
 2. Nooit openen met naam, firmanaam, oprichtingsjaar of locatie.
-3. Eerste zin van de body = het antwoord, ook als dat "nee" of "dat hangt af van…" is.
-4. Noem 2-4 concrete factoren die de prijs of het antwoord bepalen, in één opsomming.
+3. Eerste zin na de hook = de lead: neemt de vraag over en belooft het antwoord. Het antwoord zelf valt in punt 3.
+4. Drie concrete punten die samen op de hook antwoorden, het sterkste als laatste.
 5. Spiegelzinnen voor nuance: "Is…? Dan… / Is…? Dan…".
 6. Zinnen ≤ ±20 woorden; gerust beginnen met "Maar", "Daarom", "Zo", "En".
 7. je/jij/jouw, nooit u.
@@ -87,7 +103,7 @@ Sprekers zeggen het vaak iets korter dan het script.
 9. Prijzen als "vanaf", "ongeveer", "een eerste richtprijs"; cijfers met bron.
 10. Niets verzinnen: alleen wat de klant aanleverde (Client Check of bevestigd in de chat).
 11. Geen superlatieven, clichés of uitroeptekens; bewijs via concrete details of klantcitaten.
-12. Heeft de klant al een calculatortekst in zijn vorige scripts: gebruik die letterlijk; laat de intro niet herhalen wat die zegt.
-13. Sluit af met "Benieuwd…?" + één gebiedende zin met "hieronder".
-14. ±13 woorden hook, ±80-110 body + einde.
+12. Heeft de klant al een calculatortekst in zijn vorige scripts: gebruik die woorden, ingekort tot hoogstens twee zinnen.
+13. Sluit af met één gebiedende zin met "hieronder", eventueel na een korte "Benieuwd…?".
+14. ±13 woorden hook, ±95-110 woorden voor het hele script.
 15. "Hey, ik ben [naam]" alleen in een organische uitnodiging of vacature.
