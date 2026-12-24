@@ -6,26 +6,27 @@ montage en geen visuele hook: dat doet de videobot zelf.
 ## Opbouw
 
 ```
-Bovenaan de oplevering, één keer: Vast slot voor alle scripts = calculatortekst + CTA (letterlijk),
-één keer algemeen opgenomen, achteraan in elke video. Geen aparte CTA per script.
-
 S<n> · <titel>
 Invalshoek: <één regel>
 
-H1  <gesproken opening>      Filmen: …
-H2  <gesproken opening>      Filmen: …   ← in één van de twee: "bereken het in 2 minuten"
+H1  <prijsvraag> + <lead>    Filmen: …   ← met "bereken het in 2 minuten"
+H2  <twijfelvraag> + <lead>  Filmen: …   ← een veelgestelde vraag die doet stoppen met scrollen
 
-T1  <zin>                    Filmen: …
-…
-Slot  vast slot: calculatortekst + CTA (zie bovenaan)   Filmen: niets, algemene opname
+Aanbod                       alleen tekst in beeld, voor seconde 10
+T1  <pijn>                   Filmen: …
+T2  <wending>                Filmen: …
+T3  <antwoord op de hook>    Filmen: …
+T4  <slot, pakt hook terug>  Filmen: …
+Oproep                       Filmen: …
 
 Shootlijst per plek (alle scripts samen)
 
 Feiten: <feit> (<bron>, <datum>) · …
-Controle: Nieuw ✓ · 2 minuten in H<x> ✓ · hooks sluiten aan ✓ · vast slot ✓
+Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · body beantwoordt de hook ✓ · open loop tot T3 ✓ ·
+          slot pakt de hook terug ✓ · aanbod voor 10 s in beeld ✓
 ```
 
-Elke hook is een aparte video met dezelfde takes. Richtduur standaard ±35 s, of wat de gebruiker vraagt.
+Elke hook is een aparte video. Ze delen de takes alleen als die op beide hooks antwoorden (SKILL.md, stap 5). Richtduur standaard ±35 s, of wat de gebruiker vraagt.
 
 ## Feiten
 Per feit: *wat* (letterlijk zoals in het script), *bron* (gesprek of mail in Client Check + datum). Een feit zonder bron komt
@@ -39,48 +40,53 @@ De titel, de hooks als "Opening 1" en "Opening 2", en daarna de takes als lopend
 **S1 · Wat kost een nieuw plat dak?**
 Invalshoek: de prijsvraag die elke eigenaar heeft
 
-- **H1** Wat kost een nieuw plat dak nu eigenlijk? Bereken het in 2 minuten.
-  Filmen: op het dak, recht in de lens, veel ruimte boven het hoofd.
-- **H2** Lekt je plat dak weer na de eerste regen?
-  Filmen: bij de dakrand, wijst naar de oude, gebarsten dakbedekking.
+- **H1** Wat kost een nieuw plat dak? Bereken het in 2 minuten. Je legt twee offertes naast elkaar op de keukentafel. De ene is duizenden euro's goedkoper.
+  Filmen: aan de keukentafel, twee offertes, bovenaanzicht en dan de spreker.
+- **H2** Twee offertes voor je plat dak. Wie van de twee zwijgt over iets? Je zit aan de keukentafel en de goedkoopste lacht je toe.
+  Filmen: aan de keukentafel, een offerte in elke hand.
+- **Aanbod, tekst in beeld**: Bereken je prijs hieronder
 
 | Take | Tekst | Filmen |
 | --- | --- | --- |
-| T1 | Bij ons begint een nieuw plat dak vanaf ongeveer 85 euro per vierkante meter. | Op het dak, recht in de lens. |
-| T2 | Daarin zit alles: de oude laag eraf, isolatie, en een nieuwe dichting. | B-roll: oude dakbedekking lostrekken (5 s) · isolatieplaat leggen (5 s) · dichting branden (5 s). |
-| Slot | Vast slot: calculatortekst + CTA (zie bovenaan). | Niets filmen: algemene opname. |
+| T1 | Je tekent de goedkoopste. Drie weken later ligt je dak open en is het hout nat. Dat stond niet in de offerte. | B-roll: oude dakbedekking lostrekken (5 s) · hand op nat hout (5 s). |
+| T2 | Dan maar de duurste? Ook niet. Stel eerst één vraag. | Op het dak, stapt naar de lens. |
+| T3 | Wat zit er allemaal in? Bij ons is dat vanaf ongeveer 85 euro per vierkante meter: de oude laag eraf, isolatie en een nieuwe dichting. En we zeggen vooraf wat nat hout extra kost. | B-roll: isolatieplaat leggen (5 s) · dichting branden (5 s). |
+| T4 | Dan vergelijk je twee offertes die allebei alles vertellen. | Aan de dakrand, recht in de lens. |
+| Oproep | Wat kost jouw dak, alles inbegrepen? Bereken het in 2 minuten. Klik hieronder. | Recht in de lens, wijst naar onder. |
 
-Feiten: "vanaf ongeveer 85 euro per vierkante meter" (onboardingcall, 12/11)
-Controle: Nieuw ✓ · 2 minuten in H1 ✓ · hooks sluiten aan ✓ · vast slot ✓ · filmen ✓
+T3 beantwoordt H1 (wat het kost en wat erin zit) en H2 (wat een offerte verzwijgt).
 
-**Shootlijst (werf)**
-1. Op het dak, recht in de lens: H1, T1
-2. Bij de dakrand: H2
-3. B-roll: oude dakbedekking lostrekken · isolatieplaat leggen · dichting branden (elk ±5 s)
-4. Vast slot (calculatortekst + CTA): één keer, voor alle scripts
+Feiten: "vanaf ongeveer 85 euro per vierkante meter" en "vooraf zeggen wat nat hout extra kost" (onboardingcall, 12/11)
+Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · body beantwoordt de hook ✓ · open loop tot T3 ✓ · slot pakt de hook terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓
+
+**Shootlijst (woning en werf)**
+1. Keukentafel: H1, H2
+2. Op het dak: T2
+3. Aan de dakrand: T4, oproep
+4. B-roll: oude dakbedekking lostrekken · hand op nat hout · isolatieplaat leggen · dichting branden (elk ±5 s)
 
 ## JSON voor `script_zetten`
 
 ```json
 {
   "titel": "Wat kost een nieuw plat dak?",
-  "invalshoek": "de prijsvraag die elke eigenaar heeft",
+  "invalshoek": "wat een goedkope offerte verzwijgt",
   "hooks": [
-    { "id": "H1", "tekst": "Wat kost een nieuw plat dak nu eigenlijk? Bereken het in 2 minuten.",
-      "filmen": { "plek": "op het dak", "actie": "recht in de lens, veel ruimte boven het hoofd" } },
-    { "id": "H2", "tekst": "Lekt je plat dak weer na de eerste regen?" }
+    { "id": "H1", "tekst": "Wat kost een nieuw plat dak? Bereken het in 2 minuten. Je legt twee offertes naast elkaar op de keukentafel. De ene is duizenden euro's goedkoper.",
+      "filmen": { "plek": "keukentafel", "actie": "twee offertes, bovenaanzicht en dan de spreker" } },
+    { "id": "H2", "tekst": "Twee offertes voor je plat dak. Wie van de twee zwijgt over iets? Je zit aan de keukentafel en de goedkoopste lacht je toe." }
   ],
   "takes": [
-    { "id": "T2", "tekst": "Daarin zit alles: de oude laag eraf, isolatie, en een nieuwe dichting.",
+    { "id": "T1", "tekst": "Je tekent de goedkoopste. Drie weken later ligt je dak open en is het hout nat. Dat stond niet in de offerte.",
       "filmen": { "plek": "op het dak", "actie": "alleen b-roll",
-                  "extra_beeld": ["oude dakbedekking lostrekken (5 s)", "isolatieplaat leggen (5 s)", "dichting branden (5 s)"] } },
-    { "id": "Slot", "tekst": "Daarom hebben wij een gratis online calculator gemaakt. (… volledige calculatortekst …) Benieuwd wat jouw dak kost? Klik hieronder en bereken het zelf.",
-      "filmen": { "actie": "niets filmen: vast slot, één algemene opname voor alle scripts" } }
+                  "extra_beeld": ["oude dakbedekking lostrekken (5 s)", "hand op nat hout (5 s)"] } },
+    { "id": "Oproep", "tekst": "Wat kost jouw dak, alles inbegrepen? Bereken het in 2 minuten. Klik hieronder.",
+      "filmen": { "plek": "aan de dakrand", "actie": "recht in de lens, wijst naar onder" } }
   ],
   "feiten": [
-    { "tekst": "vanaf ongeveer 85 euro per vierkante meter", "bron": "onboardingcall", "datum": "2026-11-12", "take": "T1" }
+    { "tekst": "vanaf ongeveer 85 euro per vierkante meter", "bron": "onboardingcall", "datum": "2026-11-12", "take": "T3" }
   ]
 }
 ```
-In het portaal staat het vaste slot wel als laatste take in elk script (de klant leest de volledige tekst).
+Het aanbod is tekst in beeld en staat dus niet bij de takes.
 `filmen` per hook en take: `plek`, `actie`, en bij b-roll `extra_beeld` (één shot per gezegd ding). Geen `montage`.
