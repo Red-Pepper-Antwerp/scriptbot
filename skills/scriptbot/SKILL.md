@@ -31,7 +31,7 @@ van het portaal (die zoekt in alle klanten en geeft het klant-ID). Vraag alleen 
 - **Onderwerp**: waarover gaat de advertentie?
 - **Locatie**: waar wordt er gefilmd, en wat is daar te zien en te doen (stelling, oude dakbedekking, isolatie leggen,
   toonzaal)? Is er een drone, een kraan, is het team aanwezig? Dat bepaalt de filminstructies en de b-roll.
-- **Aantal**: altijd **3 scripts met elk 2 hooks**, tenzij de gebruiker in de aanvraag uitdrukkelijk iets anders vraagt.
+- **Aantal**: altijd **3 scripts met elk 3 hooks op één body** (= 9 video's), tenzij de gebruiker in de aanvraag uitdrukkelijk iets anders vraagt.
   Vraag het niet en stel het niet voor als keuze. Elk van de 3 scripts heeft een andere invalshoek.
 - **Lengte**: standaard ±35 seconden; volg een andere lengte als de gebruiker die vraagt.
 
@@ -82,20 +82,31 @@ en regisseer in die stijl, vooral als er op een werf gefilmd wordt; de hookregel
 Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take één regel **Filmen**. Geen
 montage-instructies en geen visuele hook.
 
+**Eerst de hooks, dan pas een body.** Sla dit nooit over, ook niet bij één script of een snelle vraag:
+1. Schrijf **10 hooks** per script, vanuit minstens 4 verschillende spanningen (ruzie of wantrouwen, geld dat weggaat, iets dat niet
+   lijkt te kloppen, een keuze waar je spijt van krijgt).
+2. Leg elke hook naast de vier tests in `references/stijl.md`, deel 2, en gooi weg wat op één test zakt.
+3. Toon de **5 beste** in de chat, elk met één regel waarom iemand stopt, en zeg welke 3 je aanraadt.
+4. **Stop en wacht tot de gebruiker er 3 kiest.** Schrijf de body pas daarna.
+
 Elk script heeft altijd:
-- **2 hooks: één prijsvraag en één twijfelvraag**, allebei uit de lijst van stap 4.
+- **3 hooks: één prijsvraag en twee twijfelvragen**, allemaal uit de lijst van stap 4. Het portaal bewaart er hoogstens 3;
+  vraagt de gebruiker er meer, toon de extra hooks in de chat en zeg dat ze niet in het portaal staan.
   - **Prijsvraag**: wat het kost, met "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"), bv. "Wat kost een nieuw
     plat dak nu eigenlijk? Bereken het in 2 minuten."
   - **Twijfelvraag**: de vraag waar mensen van wakker liggen: geld verliezen, spijt, ongeloof, gedoe met de buren. Ze moet
-    doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Schrijf er minstens 5,
-    toon ze en raad de sterkste aan. Een brave of algemene vraag valt af:
+    doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Een brave of algemene vraag valt af:
     "Hebben zonnepanelen nog zin?" is braaf, "Voor wie werken zonnepanelen dan?" schuurt.
   - Een hook is een **vraag** en heeft geen feit nodig. Zit er wel een bewering, prijs of cijfer in, dan geldt de
     feitenregel. De body belooft geen antwoord dat er niet is.
-- **De body hoort bij de hook.** Schrijf eerst de hook, dan pas de body. De body gaat over precies die vraag en lost ze
-  op het einde in. Beide hooks delen alleen een body als die body op **allebei** antwoordt. Lukt dat niet, dan krijgt de
-  tweede hook een eigen body, of je kiest een andere tweede hook over dezelfde twijfel. Een algemene uitleg over het
-  product die onder elke hook past, is fout.
+- **Eén body voor alle hooks van het script.** Zo levert één opname van de body meerdere video's op. Kies eerst de
+  **kerntwijfel** van het script (bv. "leg ik er niet te veel?"). Elke hook stelt die twijfel op een andere manier, de body lost ze
+  één keer in. De body moet op **elke** hook antwoorden. Lukt dat bij een hook niet, vervang dan die hook en maak de body
+  niet vager: een algemene uitleg over het product die onder elke hook past, is fout.
+  - **De naad**: T1 begint als een zin die op zichzelf staat. Geen "die stroom", "dan" of "daarom" dat naar één hook of lead
+    verwijst. T4 pakt de kerntwijfel terug, niet de woorden van één hook.
+  - **De openingen verschillen echt**: andere vraag, ander moment in de lead, andere plek of ander kader. Drie keer dezelfde
+    zin met een ander woord is één hook.
 - **Vaste opbouw: een verhaal met een open loop**, ±35 seconden, ±110 woorden:
 
   | Tijd | Deel | Wat het doet |
@@ -106,7 +117,7 @@ Elk script heeft altijd:
   | 8-15 s | T1 Pijn | Wat het hem kost of wat er misloopt, met een bedrag of een gevolg dat hij voelt. |
   | 15-19 s | T2 Wending | De kijker denkt "dan doe ik het niet". "Geen [product] dan? Toch wel. Maar …" Hier gaat de open loop open. |
   | 19-28 s | T3 Antwoord | Lost de wending in en beantwoordt de hook. Bedragen in euro's per jaar, liever dan centen of percentages. |
-  | 28-31 s | T4 Slot | Eén zin die de woorden van de hook terugpakt, zodat de cirkel rond is. |
+  | 28-31 s | T4 Slot | Eén zin die de kerntwijfel terugpakt, zodat de cirkel rond is bij elke hook. |
   | 31-35 s | Oproep | Vraagt naar wat T3 net duidelijk maakte en verwijst naar "hieronder". |
 
   Geef het antwoord nooit al in de lead of in T1. Een opsomming ("drie dingen bepalen je prijs") is uitleg en geen verhaal:
@@ -133,18 +144,19 @@ Elk script heeft altijd:
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
-2. Is er één prijsvraag met "in 2 minuten" en één twijfelvraag die doet stoppen met scrollen?
+2. Is er één prijsvraag met "in 2 minuten" en zijn er twee twijfelvragen die doen stoppen met scrollen?
 3. **Past de body bij de hook?** Lees per hook de hele video hardop. Schrijf in één zin welk antwoord T3 op de hook
-   geeft. Kan je die zin niet schrijven, of past de body ook onder een heel andere hook, herschrijf de body.
-   Blijft de open loop open tot T3? Pakt T4 de hook terug? Staat het aanbod voor seconde 10 in beeld en is de video hoogstens ±35 seconden?
+   geeft. Kan je die zin niet schrijven, vervang de hook. Past de body ook onder een hook over een andere twijfel, herschrijf de body.
+   Loopt elke lead vlot over in T1?
+   Blijft de open loop open tot T3? Pakt T4 de kerntwijfel terug? Staat het aanbod voor seconde 10 in beeld en is de video hoogstens ±35 seconden?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
 5. **Is het echt top?** Lees elk script als een kijker die wil doorscrollen. Duid het zwakste deel aan en herschrijf dat voor
    je oplevert. Zeg eerlijk welk script het sterkst en welk het zwakst is. Of een script werkt, weet je pas als het draait:
    de norm is 25% die stopt met scrollen en 30% van hen die blijft kijken.
 
-Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
-feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · body beantwoordt de hook ✓ · open loop
-tot T3 ✓ · slot pakt de hook terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓"). Onder alle scripts samen: de
+Toon elk script in de chat als: titel en invalshoek · kerntwijfel · H1, H2 en H3, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
+feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body beantwoordt elke hook ✓ · open loop
+tot T3 ✓ · slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje, en daarna het blok
 **"Dit missen we nog"** uit stap 6.
 
