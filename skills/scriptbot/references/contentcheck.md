@@ -40,6 +40,8 @@ Kijk in deze volgorde en noteer per beeld waar het staat (link of map).
    gebruiker, of de Drive-map op de computer. Kijk ook in "Aanleveringen": daar staan beelden die de klant zelf stuurde.
 3. **NAS**: de klantmap met rauwe beelden. Dat kan alleen op een computer die met de NAS verbonden is. Vraag één keer waar de
    klantmap staat (bv. `/Volumes/…` of `Z:\…`) en lees daar enkel; verplaats, hernoem of wis er niets.
+   Kijk in de mappen SCRIPT, BROLL en FOTOS van elke shoot en bekijk van elke video een paar beelden, want de bestandsnaam zegt
+   niet wat erin zit. Staan er bestanden op `.ug-tmp`, dan is een upload afgebroken: meld dat, er kunnen beelden ontbreken.
 4. **Google Mijn Bedrijf**: welke foto's staan online en van wanneer zijn ze? Heeft de gebruiker de Zapier-koppeling met
    Google Business Profile, gebruik dan twee GET-aanroepen:
    - `https://mybusinessbusinessinformation.googleapis.com/v1/accounts/-/locations?readMask=name,title&pageSize=100` geeft het
@@ -59,12 +61,13 @@ Drive-map op de computer of geef de link aan de gebruiker.
 - **Hebben we**: bekeken, bruikbaar en in de huidige look van de zaak. Met link of map.
 - **Vernieuwen**: het bestaat, maar het is ouder dan twee jaar, onscherp, verkeerd van kleur, van voor een verbouwing of
   afgekeurd door de klant. Zeg welke van de vijf.
+- Bestaat iets enkel als video terwijl er een **foto** nodig is, zeg dat dan apart. Een beeld uit een video vervangt geen portret.
 - **Ontbreekt**: je hebt **alle** bronnen bekeken en het staat nergens.
 - **Niet zeker**: je vindt het niet, maar een bron was niet bereikbaar. Schrijf welke. Zeg nooit "ontbreekt" als je de NAS of
   Drive niet kon openen. Is het beeld op deze shoot snel gemaakt, zet het dan toch in de lijst met "NAS nog nakijken" erbij.
 
 Let op voor Google Mijn Bedrijf:
-- Gebruik de originele foto, niet een versie die met AI bewerkt is. Laat de videograaf licht en witbalans ter plaatse goed zetten.
+- Gebruik de originele foto, niet een versie die met AI bewerkt is. Draagt een foto een C2PA-label, vraag dat dan eerst na. Laat de videograaf licht en witbalans ter plaatse goed zetten.
 - Geen klant herkenbaar in beeld zonder akkoord. Zonder akkoord: enkel handen, rug of detail.
 
 ## 4. Wat je toont
