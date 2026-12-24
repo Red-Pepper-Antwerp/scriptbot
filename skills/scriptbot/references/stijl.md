@@ -38,6 +38,11 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
   - Goed: "Je bent overdag niet thuis. Voor wie werken zonnepanelen dan?"
   - Afgekeurd: "Er staat een emmer op je zolder. Hoe lang ga je dat nog doen?" · "Een kleine vlek op je plafond. Hoe groot is ze
     erboven?" · "Je dak herstellen of vernieuwen? Bereken in 2 minuten wat een nieuw dak kost."
+  - Goedgekeurd (prijs, beeld en geluid samen, bedragen telkens door de klant te bevestigen):
+    - "Dit stukje gevel kost je 120 euro. Raad eens hoeveel je er nodig hebt." Beeld: handen plakken met tape één vierkante meter af.
+      Geluid: tape die scheurt.
+    - "De ene betaalt 9.600 euro voor zijn gevel. De andere 14.400. Vanwaar dat verschil?" Beeld: twee offertes tegen de muur.
+      Geluid: twee klappen.
   - Te zwak: "Zelfde straat, zelfde huis. Waarom betaalt je buur minder om te verwarmen?" · "Je dak is geïsoleerd. Je ramen zijn
     nieuw. Waarom heb je het dan nog altijd koud?" Geen prijs, geen beeld en geen geluid.
   - Keurt de gebruiker een hook goed of af, zeg dan dat deze lijst in de repo aangevuld moet worden.
