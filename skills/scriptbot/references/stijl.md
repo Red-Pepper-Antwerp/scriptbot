@@ -23,7 +23,7 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 
 ## 2. Hooks
 
-- Per script **één prijsvraag en één twijfelvraag**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
+- Per script **één prijsvraag en twee twijfelvragen**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
 - Een twijfelvraag raakt geld, spijt, ongeloof of gedoe. Test: herkent iemand zijn eigen twijfel in de eerste 3 seconden?
   Zo niet, schrijf een andere. "Gaan je buren klagen over je airco?" werkt, "Waarop let je bij een airco?" niet.
 - 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte. Andere vormen: bedrag als stelling,
@@ -31,8 +31,8 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 - 6-20 woorden, gemiddeld ±13. Visuele titel ±6 woorden.
 - De vraag die de klant zelf stelt, met het product of de werken in de zin. Nieuwsgierig en concreet.
 - Vaste kleur: "nu eigenlijk", "nu echt", "op 2 minuten", "even".
-- Elke hook heeft een eigen lead die de vraag overneemt. Twee hooks delen alleen een body die op allebei antwoordt
-  (SKILL.md, stap 5).
+- Elke hook heeft een eigen lead die de vraag overneemt. Alle hooks van een script delen één body die op elke
+  hook antwoordt (SKILL.md, stap 5).
 
 Voorbeelden (zoals echt gezegd):
 1. "Wat kost een volledige dakrenovatie nu eigenlijk? Bereken het op 2 minuten."
@@ -66,11 +66,15 @@ Voorbeelden (zoals echt gezegd):
 
 - **Hook**: "Je bent overdag niet thuis. Voor wie werken zonnepanelen dan?"
 - **Lead**: "Om één uur 's middags maken ze het meeste stroom. En jij zit op je werk." In beeld: "Bereken je prijs hieronder".
-- **T1 Pijn**: "Die stroom verkoop je voor ongeveer [bedrag]. 's Avonds zet je de was op en koop je stroom voor ongeveer [bedrag]."
+- **T1 Pijn**: "De stroom die je overdag niet gebruikt, verkoop je voor ongeveer [bedrag]. 's Avonds zet je de was op en koop je stroom voor ongeveer [bedrag]."
 - **T2 Wending**: "Geen zonnepanelen dan? Toch wel. Maar maak deze fout niet."
 - **T3 Antwoord**: "Je dak volleggen omdat er plaats is. Een paneel waarvan je alle stroom zelf gebruikt, brengt ongeveer [bedrag] per jaar op. Een paneel te veel maar [bedrag]."
 - **T4 Slot**: "Leg er dus net genoeg. Dan werken ze voor jou en niet voor het net."
 - **Oproep**: "Hoeveel heb jij er nodig? Bereken het in 2 minuten. Klik hieronder."
+
+Andere openingen op dezelfde body (kerntwijfel: leg ik er niet te veel?):
+- "Hoeveel zonnepanelen heb je echt nodig? Bereken het in 2 minuten." Lead: "Je buur heeft er twintig liggen. Dus jij ook maar twintig?"
+- "Waarom brengt het ene zonnepaneel [aantal] keer meer op dan het andere?" Lead: "Zelfde dak, zelfde merk, zelfde zon."
 
 Waarom zo, uit onze videoanalyses (november en december 2026):
 - 70 tot 75% is weg na 2 seconden: de vraag zit in de eerste zin.
