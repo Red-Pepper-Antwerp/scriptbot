@@ -8,7 +8,8 @@ Plugin voor Claude Code waarmee het team (videograaf, planner) advertentiescript
 4. Na je akkoord in de chat staat het script **finaal in het portaal**. De klant leest het via de scriptlink (die je zelf
    doorstuurt), keurt goed of geeft opmerkingen.
 5. *"Verwerk de opmerkingen van de klant op Bouwbedrijf Voorbeeld"*: de bot past aan, na je akkoord staat het nieuwe script klaar.
-6. Na het akkoord van de klant leest de videobot het script als montageplan.
+6. *"Wat missen we nog van Bouwbedrijf Voorbeeld?"*: de bot vergelijkt een vaste lijst (team, zaakvoerder, gevel, toestellen, voor en na, ...) met Drive, de NAS en Google Mijn Bedrijf en zet wat ontbreekt op de shootlijst. Dat gebeurt ook vanzelf bij elke aanvraag voor scripts. De NAS werkt alleen op een computer die ermee verbonden is.
+7. Na het akkoord van de klant leest de videobot het script als montageplan.
 
 ## Installeren met één prompt (aanrader)
 
@@ -60,6 +61,7 @@ Bijwerken: `/plugin marketplace update revenuelab`.
 | `skills/scriptbot/references/stijl.md` | de schrijfstijl van Revenue Lab: soorten scripts, hooks, toon, lengte, wat nooit voorkomt |
 | `skills/scriptbot/references/referenties.md` | referentievideo's die het team goed vindt: opbouw, tekst en shots om na te volgen |
 | `skills/scriptbot/references/scriptformaat.md` | het scriptformaat: titel, 2 hooks en de takes met filmen per take, met het JSON-formaat voor het portaal |
+| `skills/scriptbot/references/contentcheck.md` | de contentcheck: vaste lijst per klant, waar je kijkt en hoe wat ontbreekt op de shootlijst komt |
 | `.mcp.json` | de koppelingen: Client Check (`copilot-mcp`) en het portaal (`portaal-mcp`), allebei met OAuth |
 | `.claude-plugin/` | de plugin en de marketplace `revenuelab` |
 
