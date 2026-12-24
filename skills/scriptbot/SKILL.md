@@ -1,6 +1,6 @@
 ---
 name: scriptbot
-description: Schrijft advertentiescripts (korte verticale video's met een spreker) voor een klant van Revenue Lab / Red Pepper, op basis van de feiten in Client Check en de scripts die de klant al heeft; zet ze na akkoord in de chat finaal in het portaal en verwerkt de opmerkingen van de klant. Gebruik dit wanneer iemand vraagt om een script, scripts, hooks of een nieuwe invalshoek voor een advertentie of video van een klant, of om de opmerkingen van een klant op een script te verwerken.
+description: Schrijft advertentiescripts (korte verticale video's met een spreker) voor een klant van Revenue Lab / Red Pepper, op basis van de feiten in Client Check en de scripts die de klant al heeft; zet ze na akkoord in de chat finaal in het portaal en verwerkt de opmerkingen van de klant. Toont bij elke shoot ook welke foto's en video's we van de klant nog missen (o.a. voor Google Mijn Bedrijf). Gebruik dit wanneer iemand vraagt om een script, scripts, hooks of een nieuwe invalshoek voor een advertentie of video van een klant, om de opmerkingen van een klant op een script te verwerken, of om na te gaan welke content er van een klant nog ontbreekt voor een shoot.
 ---
 
 # Scriptbot
@@ -10,12 +10,14 @@ Het resultaat is de tekst van het script (hooks en takes) met per hook en per ta
 
 Werk in het Nederlands (Vlaams, spreektaal in de scripts). Kort en concreet in de chat.
 
-## Bronnen (twee koppelingen, met de eigen login van de gebruiker)
+## Bronnen (met de eigen login van de gebruiker)
 
 - **Client Check** (MCP `client-check`): het enige klantbrein. De feiten komen **altijd vers** uit Client Check, nooit uit
   je geheugen of uit een vorig gesprek: `search_clients`, `get_client_overview`, `search_conversations`,
   `get_conversation` (transcriptie van de onboardingcall, mails, WhatsApp, meetings), `search_commitments`.
 - **Portaal** (MCP `revenuelab-portaal`): `scripts_van_klant`, `script_zetten`, `opmerkingen_van_klant`, `scriptlink`.
+- **Beelden** (alleen voor de contentcheck, stap 6): Google Drive, de NAS en Google Mijn Bedrijf. Die zitten niet in de plugin;
+  `references/contentcheck.md` zegt hoe je erbij komt en wat je doet als een bron niet bereikbaar is.
 
 Vraagt een tool om in te loggen, zeg dan dat de gebruiker `/mcp` typt, de koppeling kiest en in de browser inlogt met de
 eigen account van Red Pepper. "Geen lid van het portaal": de gebruiker vraagt de beheerder van het portaal om toegang.
@@ -80,14 +82,20 @@ en regisseer in die stijl, vooral als er op een werf gefilmd wordt; de hookregel
 Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take één regel **Filmen**. Geen
 montage-instructies en geen visuele hook.
 
+**Eerst de hooks, dan pas een body.** Sla dit nooit over, ook niet bij één script of een snelle vraag:
+1. Schrijf **10 hooks** per script, vanuit minstens 4 verschillende spanningen (ruzie of wantrouwen, geld dat weggaat, iets dat niet
+   lijkt te kloppen, een keuze waar je spijt van krijgt).
+2. Leg elke hook naast de vier tests in `references/stijl.md`, deel 2, en gooi weg wat op één test zakt.
+3. Toon de **5 beste** in de chat, elk met één regel waarom iemand stopt, en zeg welke 3 je aanraadt.
+4. **Stop en wacht tot de gebruiker er 3 kiest.** Schrijf de body pas daarna.
+
 Elk script heeft altijd:
 - **3 hooks: één prijsvraag en twee twijfelvragen**, allemaal uit de lijst van stap 4. Het portaal bewaart er hoogstens 3;
   vraagt de gebruiker er meer, toon de extra hooks in de chat en zeg dat ze niet in het portaal staan.
   - **Prijsvraag**: wat het kost, met "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"), bv. "Wat kost een nieuw
     plat dak nu eigenlijk? Bereken het in 2 minuten."
   - **Twijfelvraag**: de vraag waar mensen van wakker liggen: geld verliezen, spijt, ongeloof, gedoe met de buren. Ze moet
-    doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Schrijf er minstens 5,
-    toon ze en raad de sterkste twee aan. Een brave of algemene vraag valt af:
+    doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Een brave of algemene vraag valt af:
     "Hebben zonnepanelen nog zin?" is braaf, "Voor wie werken zonnepanelen dan?" schuurt.
   - Een hook is een **vraag** en heeft geen feit nodig. Zit er wel een bewering, prijs of cijfer in, dan geldt de
     feitenregel. De body belooft geen antwoord dat er niet is.
@@ -149,7 +157,8 @@ Elk script heeft altijd:
 Toon elk script in de chat als: titel en invalshoek · kerntwijfel · H1, H2 en H3, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
 feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body beantwoordt elke hook ✓ · open loop
 tot T3 ✓ · slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓"). Onder alle scripts samen: de
-**shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje.
+**shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje, en daarna het blok
+**"Dit missen we nog"** uit stap 6.
 
 Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").
 
@@ -157,7 +166,16 @@ Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").
 > Zijn de scripts goed? Typ **akkoord**: dan zet ik ze in het portaal en krijg je meteen de scriptlink voor de klant.
 > Wil je iets anders, zeg het gewoon (bv. "hook 2 korter", "S3 een andere invalshoek").
 
-### 6. Naar het portaal (alleen na een uitdrukkelijk akkoord)
+### 6. Contentcheck: wat missen we nog?
+Doe dit bij elke aanvraag voor een shoot, na de scripts, en ook apart als de gebruiker vraagt wat er van een klant nog
+ontbreekt. **Lees `references/contentcheck.md`** en volg de vaste lijst, de bronnen en het formaat.
+In het kort: vergelijk de vaste lijst met Drive, de NAS en Google Mijn Bedrijf, bekijk de beelden zelf en zet hoogstens 6
+ontbrekende beelden als concrete opdracht op de shootlijst. Was een bron niet bereikbaar, zeg dan welke en noem het beeld
+"niet zeker" in plaats van "ontbreekt". Maak geen route of rijplanning.
+
+De contentcheck gaat niet naar het portaal: de klant ziet hem niet.
+
+### 7. Naar het portaal (alleen na een uitdrukkelijk akkoord)
 Zet een script pas in het portaal als de gebruiker het **uitdrukkelijk** goedkeurt ("akkoord", "zet maar in het portaal",
 "goed zo"). Vraag het anders. Dan:
 1. `script_zetten` met het script als JSON (formaat §6 in `references/scriptformaat.md`), één aanroep per script, zonder `nr`.
@@ -170,7 +188,7 @@ Zet een script pas in het portaal als de gebruiker het **uitdrukkelijk** goedkeu
 Het portaal houdt geen versies bij: wat je zet, is wat de klant ziet. De klant ziet alleen de tekst (titel, openingen, de
 takes als lopende tekst), nooit de regie of de feiten. Schrijf de tekst dus zo dat ze ook zonder regie leest.
 
-### 7. Opmerkingen van de klant verwerken
+### 8. Opmerkingen van de klant verwerken
 Vraagt de gebruiker om de opmerkingen te verwerken: `opmerkingen_van_klant`. Toon per script de opmerkingen (met de zin
 waarover het gaat), stel de aanpassing voor, en doe opnieuw de feitencheck voor wat verandert. Na akkoord: `script_zetten`
 met het **nr** van het script. De opmerkingen staan dan als verwerkt; de klant ziet het nieuwe script via dezelfde link.

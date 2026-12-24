@@ -26,6 +26,16 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 - Per script **één prijsvraag en twee twijfelvragen**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
 - Een twijfelvraag raakt geld, spijt, ongeloof of gedoe. Test: herkent iemand zijn eigen twijfel in de eerste 3 seconden?
   Zo niet, schrijf een andere. "Gaan je buren klagen over je airco?" werkt, "Waarop let je bij een airco?" niet.
+- **Vier tests, een hook moet ze alle vier halen:**
+  1. **Spanning**: er botst iets. Twee mensen spreken elkaar tegen, geld gaat naar een ander, of iets klopt niet.
+  2. **Breed**: iedereen met een eigen huis voelt zich aangesproken, niet alleen wie vandaag het probleem heeft (een lek, een defect).
+  3. **Nieuw**: geen beeld of vraag die elke concurrent al gebruikt (een emmer onder het lek, een vlek op het plafond).
+  4. **Open**: je kan het antwoord niet raden en niet met een simpele ja of nee wegklikken.
+- **Meetlat uit de feedback van Wannes (24/12/2026):**
+  - Goed: "Je bent overdag niet thuis. Voor wie werken zonnepanelen dan?"
+  - Afgekeurd: "Er staat een emmer op je zolder. Hoe lang ga je dat nog doen?" · "Een kleine vlek op je plafond. Hoe groot is ze
+    erboven?" · "Je dak herstellen of vernieuwen? Bereken in 2 minuten wat een nieuw dak kost."
+  - Keurt de gebruiker een hook goed of af, zeg dan dat deze lijst in de repo aangevuld moet worden.
 - 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte. Andere vormen: bedrag als stelling,
   "Wist je dat…", waarschuwing ("Maak deze fout niet."), contrast ("X is één ding. Maar…").
 - 6-20 woorden, gemiddeld ±13. Visuele titel ±6 woorden.
@@ -34,7 +44,7 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 - Elke hook heeft een eigen lead die de vraag overneemt. Alle hooks van een script delen één body die op elke
   hook antwoordt (SKILL.md, stap 5).
 
-Voorbeelden (zoals echt gezegd):
+Voorbeelden uit oude scripts (zoals echt gezegd). Gebruik ze voor de **toon**, niet als maatstaf: enkele zakken op de vier tests.
 1. "Wat kost een volledige dakrenovatie nu eigenlijk? Bereken het op 2 minuten."
 2. "Waarom kost het ene dak [bedrag] en het andere dak [bedrag]?"
 3. "Hoeveel kost een waterverzachter nu echt? Niet alleen in aankoop, maar ook qua zoutverbruik en onderhoud."
