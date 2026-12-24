@@ -79,18 +79,21 @@ vertrek van de vorige scripts van de klant uit stap 3. Bij 3 scripts: drie versc
 **Lees ook `references/referenties.md`**: video's die het team goed vindt qua tekst en shots (bv. R1, een werfvideo
 waarin de spreker vertelt en zijn stem doorloopt over drone, werkshots, close-ups en een eindshot met het team). Schrijf
 en regisseer in die stijl, vooral als er op een werf gefilmd wordt; de hookregels en de feitenregels blijven gelden.
-Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take één regel **Filmen**. Geen
-montage-instructies en geen visuele hook.
+Schrijf volgens `references/scriptformaat.md`: tekst + per hook en per take één regel **Filmen**, en per hook ook **Beeld** en
+**Geluid**. Verder geen montage-instructies.
 
 **Eerst de hooks, dan pas een body.** Sla dit nooit over, ook niet bij één script of een snelle vraag:
-1. Schrijf **10 hooks** per script, vanuit minstens 4 verschillende spanningen (ruzie of wantrouwen, geld dat weggaat, iets dat niet
-   lijkt te kloppen, een keuze waar je spijt van krijgt).
+1. Schrijf **10 hooks** per script, **minstens 7 over de prijs**: een prijsverschil, "vanaf [bedrag]", wat er niet in de prijs zit, de
+   prijs van iets dat je kan aanwijzen, wat niets doen kost. Prijs werkt bij onze klanten het best. Elke hook heeft drie lagen:
+   - **Gesproken**: de zin zelf, met het bedrag of het prijswoord zo vroeg mogelijk. Een bedrag heeft altijd een bron.
+   - **Beeld**: één beweging in de eerste seconde die je zonder geluid snapt. Geen spreker die gewoon in beeld staat.
+   - **Geluid**: één herkenbaar geluid dat bij het beeld of het bedrag hoort (papier dat scheurt, een klop op de muur, een kassa).
 2. Leg elke hook naast de vier tests in `references/stijl.md`, deel 2, en gooi weg wat op één test zakt.
-3. Toon de **5 beste** in de chat, elk met één regel waarom iemand stopt, en zeg welke 3 je aanraadt.
+3. Toon de **5 beste** in de chat met gesproken zin, beeld en geluid, elk met één regel waarom iemand stopt, en zeg welke 3 je aanraadt.
 4. **Stop en wacht tot de gebruiker er 3 kiest.** Schrijf de body pas daarna.
 
 Elk script heeft altijd:
-- **3 hooks: één prijsvraag en twee twijfelvragen**, allemaal uit de lijst van stap 4. Het portaal bewaart er hoogstens 3;
+- **3 hooks, waarvan minstens 2 over de prijs**. Eén ervan zegt "bereken het in 2 minuten". Het portaal bewaart er hoogstens 3;
   vraagt de gebruiker er meer, toon de extra hooks in de chat en zeg dat ze niet in het portaal staan.
   - **Prijsvraag**: wat het kost, met "bereken het in 2 minuten" (of "bereken in 2 minuten wat …"), bv. "Wat kost een nieuw
     plat dak nu eigenlijk? Bereken het in 2 minuten."
@@ -144,7 +147,7 @@ Elk script heeft altijd:
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
-2. Is er één prijsvraag met "in 2 minuten" en zijn er twee twijfelvragen die doen stoppen met scrollen?
+2. Gaan minstens 2 hooks over de prijs, zit in één ervan "in 2 minuten" en heeft elke hook een eigen beeld en een eigen geluid?
 3. **Past de body bij de hook?** Lees per hook de hele video hardop. Schrijf in één zin welk antwoord T3 op de hook
    geeft. Kan je die zin niet schrijven, vervang de hook. Past de body ook onder een hook over een andere twijfel, herschrijf de body.
    Loopt elke lead vlot over in T1?
@@ -155,7 +158,7 @@ Elk script heeft altijd:
    de norm is 25% die stopt met scrollen en 30% van hen die blijft kijken.
 
 Toon elk script in de chat als: titel en invalshoek · kerntwijfel · H1, H2 en H3, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
-feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body beantwoordt elke hook ✓ · open loop
+feiten · de controleregel ("Nieuw ✓ · prijshooks, één met 2 minuten ✓ · beeld en geluid per hook ✓ · body beantwoordt elke hook ✓ · open loop
 tot T3 ✓ · slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje, en daarna het blok
 **"Dit missen we nog"** uit stap 6.
