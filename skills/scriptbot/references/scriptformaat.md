@@ -1,7 +1,7 @@
 # Scriptformaat
 
-Een script is de tekst (titel, 3 hooks, de takes) met per hook en per take één concrete regel **Filmen**. Geen
-montage en geen visuele hook: dat doet de videobot zelf.
+Een script is de tekst (titel, 3 hooks, de takes) met per hook en per take één concrete regel **Filmen**, en per hook
+ook **Beeld** (de beweging in de eerste seconde) en **Geluid**. De rest van de montage doet de videobot zelf.
 
 ## Opbouw
 
@@ -10,9 +10,9 @@ S<n> · <titel>
 Invalshoek: <één regel>
 Kerntwijfel: <de ene vraag achter alle hooks>
 
-H1  <prijsvraag> + <lead>    Filmen: …   ← met "bereken het in 2 minuten"
-H2  <twijfelvraag> + <lead>  Filmen: …   ← een veelgestelde vraag die doet stoppen met scrollen
-H3  <twijfelvraag> + <lead>  Filmen: …   ← dezelfde kerntwijfel, ander moment en andere plek
+H1  <prijshook> + <lead>   Beeld: …  Geluid: …  Filmen: …   ← met "bereken het in 2 minuten"
+H2  <prijshook> + <lead>   Beeld: …  Geluid: …  Filmen: …
+H3  <prijs- of twijfelhook> + <lead>   Beeld: …  Geluid: …  Filmen: …
 
 Aanbod                       alleen tekst in beeld, voor seconde 10
 T1  <pijn, staat op zichzelf>  Filmen: …
@@ -25,7 +25,7 @@ Shootlijst per plek (alle scripts samen)
 Dit missen we nog (contentcheck.md, §4)
 
 Feiten: <feit> (<bron>, <datum>) · …
-Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body beantwoordt elke hook ✓ · open loop tot T3 ✓ ·
+Controle: Nieuw ✓ · prijshooks, één met 2 minuten ✓ · beeld en geluid per hook ✓ · body beantwoordt elke hook ✓ · open loop tot T3 ✓ ·
           slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓
 ```
 
@@ -45,10 +45,13 @@ Invalshoek: de prijsvraag die elke eigenaar heeft
 Kerntwijfel: zit alles wel in die prijs?
 
 - **H1** Wat kost een nieuw plat dak? Bereken het in 2 minuten. Je legt twee offertes naast elkaar op de keukentafel. De ene is duizenden euro's goedkoper.
+  Beeld: twee offertes vallen op tafel. Geluid: twee keer papier op hout.
   Filmen: aan de keukentafel, twee offertes, bovenaanzicht en dan de spreker.
 - **H2** Twee offertes voor je plat dak. Wie van de twee zwijgt over iets? Je zit aan de keukentafel en de goedkoopste lacht je toe.
+  Beeld: hij houdt één offerte tegen het licht. Geluid: papier dat opengevouwen wordt.
   Filmen: aan de keukentafel, een offerte in elke hand.
 - **H3** Waarom is de goedkoopste offerte voor je dak vaak de duurste? De dakwerker is net weg. Zijn blad ligt op de motorkap.
+  Beeld: een hand legt het blad op de motorkap. Geluid: autodeur die dichtslaat.
   Filmen: op de oprit naast de wagen, offerte in de hand.
 - **Aanbod, tekst in beeld**: Bereken je prijs hieronder
 
@@ -63,7 +66,7 @@ Kerntwijfel: zit alles wel in die prijs?
 T3 beantwoordt H1 (wat het kost en wat erin zit), H2 (wat een offerte verzwijgt) en H3 (wat er achteraf bijkomt).
 
 Feiten: "vanaf ongeveer 85 euro per vierkante meter" en "vooraf zeggen wat nat hout extra kost" (onboardingcall, 12/11)
-Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body beantwoordt elke hook ✓ · open loop tot T3 ✓ · slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓
+Controle: Nieuw ✓ · prijshooks, één met 2 minuten ✓ · beeld en geluid per hook ✓ · body beantwoordt elke hook ✓ · open loop tot T3 ✓ · slot pakt de kerntwijfel terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓
 
 **Shootlijst (woning en werf)**
 1. Keukentafel: H1, H2
@@ -80,7 +83,7 @@ Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body
   "invalshoek": "wat een goedkope offerte verzwijgt",
   "hooks": [
     { "id": "H1", "tekst": "Wat kost een nieuw plat dak? Bereken het in 2 minuten. Je legt twee offertes naast elkaar op de keukentafel. De ene is duizenden euro's goedkoper.",
-      "filmen": { "plek": "keukentafel", "actie": "twee offertes, bovenaanzicht en dan de spreker" } },
+      "filmen": { "plek": "keukentafel", "actie": "beeld: twee offertes vallen op tafel, dan de spreker · geluid: twee keer papier op hout" } },
     { "id": "H2", "tekst": "Twee offertes voor je plat dak. Wie van de twee zwijgt over iets? Je zit aan de keukentafel en de goedkoopste lacht je toe." },
     { "id": "H3", "tekst": "Waarom is de goedkoopste offerte voor je dak vaak de duurste? De dakwerker is net weg. Zijn blad ligt op de motorkap." }
   ],
@@ -97,4 +100,4 @@ Controle: Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvragen ✓ · body
 }
 ```
 Het aanbod is tekst in beeld en staat dus niet bij de takes.
-`filmen` per hook en take: `plek`, `actie`, en bij b-roll `extra_beeld` (één shot per gezegd ding). Geen `montage`.
+Zet Beeld en Geluid van een hook in `actie`. `filmen` per hook en take: `plek`, `actie`, en bij b-roll `extra_beeld` (één shot per gezegd ding). Geen `montage`.

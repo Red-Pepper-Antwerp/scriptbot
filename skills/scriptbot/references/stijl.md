@@ -23,9 +23,12 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
 
 ## 2. Hooks
 
-- Per script **één prijsvraag en twee twijfelvragen**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
+- Per script **minstens 2 van de 3 hooks over de prijs**, vertrokken van wat particulieren het vaakst vragen (SKILL.md, stap 4).
 - Een twijfelvraag raakt geld, spijt, ongeloof of gedoe. Test: herkent iemand zijn eigen twijfel in de eerste 3 seconden?
   Zo niet, schrijf een andere. "Gaan je buren klagen over je airco?" werkt, "Waarop let je bij een airco?" niet.
+- **Prijs eerst.** In één campagne met drie video's voor hetzelfde product gaf de prijsvideo een lead voor 2,18 euro, tegenover 2,79 en
+  3,58 euro voor de twee andere (najaar 2026). Een bedrag in de hook is sterker dan het woord "prijs".
+- **Beeld en geluid horen bij de hook.** Een hook zonder beweging in de eerste seconde of zonder eigen geluid is niet af.
 - **Vier tests, een hook moet ze alle vier halen:**
   1. **Spanning**: er botst iets. Twee mensen spreken elkaar tegen, geld gaat naar een ander, of iets klopt niet.
   2. **Breed**: iedereen met een eigen huis voelt zich aangesproken, niet alleen wie vandaag het probleem heeft (een lek, een defect).
@@ -35,6 +38,13 @@ Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag 
   - Goed: "Je bent overdag niet thuis. Voor wie werken zonnepanelen dan?"
   - Afgekeurd: "Er staat een emmer op je zolder. Hoe lang ga je dat nog doen?" · "Een kleine vlek op je plafond. Hoe groot is ze
     erboven?" · "Je dak herstellen of vernieuwen? Bereken in 2 minuten wat een nieuw dak kost."
+  - Goedgekeurd (prijs, beeld en geluid samen, bedragen telkens door de klant te bevestigen):
+    - "Dit stukje gevel kost je 120 euro. Raad eens hoeveel je er nodig hebt." Beeld: handen plakken met tape één vierkante meter af.
+      Geluid: tape die scheurt.
+    - "De ene betaalt 9.600 euro voor zijn gevel. De andere 14.400. Vanwaar dat verschil?" Beeld: twee offertes tegen de muur.
+      Geluid: twee klappen.
+  - Te zwak: "Zelfde straat, zelfde huis. Waarom betaalt je buur minder om te verwarmen?" · "Je dak is geïsoleerd. Je ramen zijn
+    nieuw. Waarom heb je het dan nog altijd koud?" Geen prijs, geen beeld en geen geluid.
   - Keurt de gebruiker een hook goed of af, zeg dan dat deze lijst in de repo aangevuld moet worden.
 - 1 of 2 zinnen: eerst een vraag (±70%), dan een belofte. Andere vormen: bedrag als stelling,
   "Wist je dat…", waarschuwing ("Maak deze fout niet."), contrast ("X is één ding. Maar…").
