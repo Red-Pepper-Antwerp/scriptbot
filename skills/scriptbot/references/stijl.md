@@ -64,7 +64,7 @@ Voorbeelden (zoals echt gezegd):
 
 ### Verhaal met open loop: voorbeeld (goedgekeurd door Wannes, 24/12/2026)
 
-- **Hook**: "Je bent overdag niet thuis. Voor wie werken je zonnepanelen dan?"
+- **Hook**: "Je bent overdag niet thuis. Voor wie werken zonnepanelen dan?"
 - **Lead**: "Om één uur 's middags maken ze het meeste stroom. En jij zit op je werk." In beeld: "Bereken je prijs hieronder".
 - **T1 Pijn**: "Die stroom verkoop je voor ongeveer [bedrag]. 's Avonds zet je de was op en koop je stroom voor ongeveer [bedrag]."
 - **T2 Wending**: "Geen zonnepanelen dan? Toch wel. Maar maak deze fout niet."

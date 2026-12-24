@@ -87,7 +87,7 @@ Elk script heeft altijd:
   - **Twijfelvraag**: de vraag waar mensen van wakker liggen: geld verliezen, spijt, ongeloof, gedoe met de buren. Ze moet
     doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Schrijf er minstens 5,
     toon ze en raad de sterkste aan. Een brave of algemene vraag valt af:
-    "Hebben zonnepanelen nog zin?" is braaf, "Voor wie werken je zonnepanelen dan?" schuurt.
+    "Hebben zonnepanelen nog zin?" is braaf, "Voor wie werken zonnepanelen dan?" schuurt.
   - Een hook is een **vraag** en heeft geen feit nodig. Zit er wel een bewering, prijs of cijfer in, dan geldt de
     feitenregel. De body belooft geen antwoord dat er niet is.
 - **De body hoort bij de hook.** Schrijf eerst de hook, dan pas de body. De body gaat over precies die vraag en lost ze
@@ -109,6 +109,10 @@ Elk script heeft altijd:
 
   Geef het antwoord nooit al in de lead of in T1. Een opsomming ("drie dingen bepalen je prijs") is uitleg en geen verhaal:
   gebruik die alleen als de gebruiker erom vraagt.
+- **De kijker hoeft niet te rekenen.** Geef het resultaat, geen som die hij zelf moet maken: "elke zonnige dag laat je tot
+  [bedrag] liggen" werkt, "deel de prijs door je besparing" niet.
+- **De hook past bij wie kijkt.** Heeft de kijker het product nog niet, schrijf dan "Voor wie werken zonnepanelen dan?" en niet
+  "je zonnepanelen". Is het script voor wie al iets heeft, zeg dat in de lead ("Je hebt zonnepanelen. En toch …").
 - **De oproep hoort bij het script** en telt hoogstens drie korte zinnen, bv. "Hoeveel heb jij er nodig? Bereken het in 2 minuten.
   Klik hieronder." Ga eerst na of de klant voor dit product een calculator heeft en of die toont wat de oproep belooft. Zo niet,
   laat de kijker een prijs of advies vragen.
@@ -132,6 +136,9 @@ Elk script heeft altijd:
    geeft. Kan je die zin niet schrijven, of past de body ook onder een heel andere hook, herschrijf de body.
    Blijft de open loop open tot T3? Pakt T4 de hook terug? Staat het aanbod voor seconde 10 in beeld en is de video hoogstens ±35 seconden?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
+5. **Is het echt top?** Lees elk script als een kijker die wil doorscrollen. Duid het zwakste deel aan en herschrijf dat voor
+   je oplevert. Zeg eerlijk welk script het sterkst en welk het zwakst is. Of een script werkt, weet je pas als het draait:
+   de norm is 25% die stopt met scrollen en 30% van hen die blijft kijken.
 
 Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
 feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · body beantwoordt de hook ✓ · open loop
