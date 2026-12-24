@@ -8,8 +8,8 @@ Voorbeeldvideo's die het team goed vindt (tekst en shots): `referenties.md`.
 
 | Soort | Aandeel | Opbouw |
 | --- | --- | --- |
-| **Prijsvraag + calculator** | ±55% | 1. Hook: prijsvraag, of herkenbaar probleem + "bereken het op 2 minuten". 2. Intro (2-3 zinnen): "de prijs hangt af van…" (2-4 factoren). 3. Korte oproep naar de calculator. |
-| **Vraag-antwoord / misverstand** | ±15% | 1. Vakvraag als hook ("Kan je…?", "Is … echt nodig?"). 2. Een lead die het antwoord nog openhoudt ("Dat hangt af van drie dingen…"). 3. Twee voorwaarden in spiegelbeeld ("Zit het nog goed vast? Dan… / Is het beschadigd? Dan…"). 4. Brug naar de prijs ("heeft natuurlijk ook invloed op de prijs"). 5. Calculator en CTA. |
+| **Prijsvraag + calculator** | ±55% | 1. Hook: prijsvraag, of herkenbaar probleem + "bereken het op 2 minuten". 2. Wat een verkeerde keuze kost en wat de prijs vooral bepaalt, als verhaal. 3. Korte oproep naar de calculator. |
+| **Vraag-antwoord / misverstand** | ±15% | 1. Vakvraag als hook ("Kan je…?", "Is … echt nodig?"). 2. Een lead met een herkenbaar moment, het antwoord blijft open. 3. Twee voorwaarden in spiegelbeeld ("Zit het nog goed vast? Dan… / Is het beschadigd? Dan…"). 4. Brug naar de prijs ("heeft natuurlijk ook invloed op de prijs"). 5. Calculator en CTA. |
 | **Prijsvoorbeeld / aanbod "vanaf"** | ±12% | 1. Het bedrag in de hook. 2. Wat je daarvoor krijgt, concreet. 3. "Uiteraard hangt de prijs voor jouw woning af van…". 4. Calculator of afspraak. |
 | **Cijfer- of nieuwshook** | ±8% | 1. "Wist je dat…" met een cijfer (met bron). 2. Wat dat betekent voor jou. 3. Calculator. 4. CTA. |
 | **Werfverhaal / bewoner aan het woord** | ±10% | 1. Hook. 2. Situeren ná de hook: "We zijn vandaag in [gemeente], bij een koppel waar we…". 3. De klant aan het woord. 4. Overgangszin. 5. Calculator en CTA. |
@@ -17,7 +17,7 @@ Voorbeeldvideo's die het team goed vindt (tekst en shots): `referenties.md`.
 | **Uitnodiging door de zaakvoerder** (organisch) | zeldzaam | "Hey, ik ben [naam] van [klant]." + persoonlijk detail, het probleem dat hij elke dag ziet, wat je krijgt ("geen verkoopspraatje"), warme uitnodiging. |
 
 De opbouw van de advertentiesoorten volgt altijd het schema met open loop uit SKILL.md, stap 5: de kolom hierboven zegt
-welke inhoud in de drie punten komt.
+welke inhoud erin komt.
 
 Bij 3 scripts in één aanvraag: kies **verschillende soorten** (bv. prijsvraag + calculator, vraag-antwoord, prijsvoorbeeld of werfverhaal), passend bij de feiten.
 
@@ -50,7 +50,7 @@ Voorbeelden (zoals echt gezegd):
 
 - Zinnen van 8-20 woorden, één gedachte per zin. Een opsomming van drie dingen in één zin ("de oppervlakte, de staat
   van je huidige dak en de isolatie").
-- Het antwoord valt in punt 3, niet vroeger. Het is eerlijk en vaak genuanceerd ("dat hangt af van…", "niet meteen…", "soms volstaat…"). Uitleggen als
+- Het antwoord valt in T3, niet vroeger. Het is eerlijk en vaak genuanceerd ("dat hangt af van…", "niet meteen…", "soms volstaat…"). Uitleggen als
   een vakman aan tafel, niet als een folder. Een vakterm krijgt meteen een korte uitleg.
 - Verbindingswoorden: "Maar", "Daarom", "Zo", "En", "Dus", "natuurlijk", "uiteraard".
 - Prijzen voorzichtig: "vanaf [bedrag]", "ongeveer", "een eerste richtprijs", "met welk budget je ongeveer rekening moet
@@ -62,12 +62,15 @@ Voorbeelden (zoals echt gezegd):
 - Altijd je/jij/jouw, nooit u. Verzorgde spreektaal met een lichte Vlaamse kleur ("op 2 minuten", "op voorhand",
   "eens", "even", "gewoon", "kijk even mee"). Losser ("hé", "goesting") alleen bij vacatures en organische posts.
 
-### Open loop: voorbeeld (uit het script voor een hellend dak, 3/12/2026)
+### Verhaal met open loop: voorbeeld (goedgekeurd door Wannes, 24/12/2026)
 
-- **Hook**: "Twee offertes voor hetzelfde dak. De ene [bedrag], de andere duizenden euro's minder."
-- **Lead**: "Is de dure te duur? Niet altijd. Ik toon je de drie dingen die het verschil maken."
-- **Aanbod**: "Wil je je eigen prijs al weten? Onderaan staat onze calculator. Maar kijk eerst dit."
-- **Haakje op het einde van punt 2**: "En het derde kost het meest."
+- **Hook**: "Je bent overdag niet thuis. Voor wie werken je zonnepanelen dan?"
+- **Lead**: "Om één uur 's middags maken ze het meeste stroom. En jij zit op je werk." In beeld: "Bereken je prijs hieronder".
+- **T1 Pijn**: "Die stroom verkoop je voor ongeveer [bedrag]. 's Avonds zet je de was op en koop je stroom voor ongeveer [bedrag]."
+- **T2 Wending**: "Geen zonnepanelen dan? Toch wel. Maar maak deze fout niet."
+- **T3 Antwoord**: "Je dak volleggen omdat er plaats is. Een paneel waarvan je alle stroom zelf gebruikt, brengt ongeveer [bedrag] per jaar op. Een paneel te veel maar [bedrag]."
+- **T4 Slot**: "Leg er dus net genoeg. Dan werken ze voor jou en niet voor het net."
+- **Oproep**: "Hoeveel heb jij er nodig? Bereken het in 2 minuten. Klik hieronder."
 
 Waarom zo, uit onze videoanalyses (november en december 2026):
 - 70 tot 75% is weg na 2 seconden: de vraag zit in de eerste zin.
@@ -94,8 +97,8 @@ Sprekers zeggen het vaak iets korter dan het script.
 
 1. Open met de vraag die de klant zelf stelt, met het product of de werken erin (≤ 20 woorden), gevolgd door een lead.
 2. Nooit openen met naam, firmanaam, oprichtingsjaar of locatie.
-3. Eerste zin na de hook = de lead: neemt de vraag over en belooft het antwoord. Het antwoord zelf valt in punt 3.
-4. Drie concrete punten die samen op de hook antwoorden, het sterkste als laatste.
+3. Eerste zin na de hook = de lead: een herkenbaar moment uit de dag van de kijker. Het antwoord valt pas in T3.
+4. Pijn, wending, antwoord, slot (SKILL.md, stap 5). Eén gedachte per deel, bedragen in euro's.
 5. Spiegelzinnen voor nuance: "Is…? Dan… / Is…? Dan…".
 6. Zinnen ≤ ±20 woorden; gerust beginnen met "Maar", "Daarom", "Zo", "En".
 7. je/jij/jouw, nooit u.

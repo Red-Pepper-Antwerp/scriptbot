@@ -86,36 +86,35 @@ Elk script heeft altijd:
     plat dak nu eigenlijk? Bereken het in 2 minuten."
   - **Twijfelvraag**: de vraag waar mensen van wakker liggen: geld verliezen, spijt, ongeloof, gedoe met de buren. Ze moet
     doen stoppen met scrollen, bv. "Nu een thuisbatterij kopen of wachten tot ze goedkoper zijn?" Schrijf er minstens 5,
-    toon ze en raad de sterkste aan. Een brave of algemene vraag valt af.
+    toon ze en raad de sterkste aan. Een brave of algemene vraag valt af:
+    "Hebben zonnepanelen nog zin?" is braaf, "Voor wie werken je zonnepanelen dan?" schuurt.
   - Een hook is een **vraag** en heeft geen feit nodig. Zit er wel een bewering, prijs of cijfer in, dan geldt de
     feitenregel. De body belooft geen antwoord dat er niet is.
 - **De body hoort bij de hook.** Schrijf eerst de hook, dan pas de body. De body gaat over precies die vraag en lost ze
   op het einde in. Beide hooks delen alleen een body als die body op **allebei** antwoordt. Lukt dat niet, dan krijgt de
   tweede hook een eigen body, of je kiest een andere tweede hook over dezelfde twijfel. Een algemene uitleg over het
   product die onder elke hook past, is fout.
-- **Vaste opbouw met open loop**, ±35 seconden:
+- **Vaste opbouw: een verhaal met een open loop**, ±35 seconden, ±110 woorden:
 
   | Tijd | Deel | Wat het doet |
   | --- | --- | --- |
-  | 0-3 s | Hook | De vraag. |
-  | 3-7 s | Lead | Neemt de vraag over en belooft iets, zonder het antwoord te geven: "Dat hangt af van drie dingen en het derde …". **Elke hook heeft een eigen lead**; zet die mee in de tekst van de hook. |
-  | 7-10 s | Aanbod | De calculator al even noemen: "Je eigen prijs bereken je hieronder. Maar kijk eerst dit." |
-  | 10-17 s | Punt 1 | Eén gedachte. |
-  | 17-23 s | Punt 2 | Eén gedachte. Eindigt met een haakje naar punt 3: "En het derde kost het meest." |
-  | 23-30 s | Punt 3 | Het sterkste punt. Hier valt het antwoord op de hook. |
-  | 30-35 s | Oproep | Eén of twee zinnen, hetzelfde aanbod als op 7 seconden. |
+  | 0-3 s | Hook | De vraag die schuurt. |
+  | 3-8 s | Lead | Een herkenbaar moment uit de dag van de kijker: een uur, een plek, wat hij doet. Geen uitleg en geen antwoord. **Elke hook heeft een eigen lead**; zet die mee in de tekst van de hook. |
+  | voor 10 s | Aanbod | Alleen als **tekst in beeld** ("Bereken je prijs hieronder"). Niet uitspreken: dat breekt het verhaal. |
+  | 8-15 s | T1 Pijn | Wat het hem kost of wat er misloopt, met een bedrag of een gevolg dat hij voelt. |
+  | 15-19 s | T2 Wending | De kijker denkt "dan doe ik het niet". "Geen [product] dan? Toch wel. Maar …" Hier gaat de open loop open. |
+  | 19-28 s | T3 Antwoord | Lost de wending in en beantwoordt de hook. Bedragen in euro's per jaar, liever dan centen of percentages. |
+  | 28-31 s | T4 Slot | Eén zin die de woorden van de hook terugpakt, zodat de cirkel rond is. |
+  | 31-35 s | Oproep | Vraagt naar wat T3 net duidelijk maakte en verwijst naar "hieronder". |
 
-  Wat de lead over punt 3 belooft, moet punt 3 ook waarmaken. Geef het antwoord nooit al in de lead of in punt 1.
-- **Aanbod en oproep zijn in alle scripts gelijk** en worden **één keer algemeen opgenomen**. Toon ze één keer bovenaan de
-  oplevering. Standaard, met het product ingevuld:
-  > **Aanbod:** Je eigen prijs bereken je hieronder. Maar kijk eerst dit.
-  > **Oproep:** Bereken in 2 minuten wat jouw [product] kost. Klik hieronder.
-  Heeft de klant een eigen goedgekeurde calculatortekst, neem daar de woorden uit over, maar hou de oproep op hoogstens
-  twee zinnen: na 28 seconden kijkt nog maar 2 tot 5% van wie de video start. Ga eerst na of de klant voor dit product
-  een calculator heeft. Zo niet, schrijf een aanbod en een oproep om een prijs of advies te vragen.
+  Geef het antwoord nooit al in de lead of in T1. Een opsomming ("drie dingen bepalen je prijs") is uitleg en geen verhaal:
+  gebruik die alleen als de gebruiker erom vraagt.
+- **De oproep hoort bij het script** en telt hoogstens drie korte zinnen, bv. "Hoeveel heb jij er nodig? Bereken het in 2 minuten.
+  Klik hieronder." Ga eerst na of de klant voor dit product een calculator heeft en of die toont wat de oproep belooft. Zo niet,
+  laat de kijker een prijs of advies vragen.
 - **Feiten**: elk gebruikt feit met bron en datum.
 
-**Filmen: concreet, per hook en per take.** Kies één van vier:
+**Filmen: concreet, per hook en per take.** Kies uit:
 - **Spreker**: plek op de locatie + wat hij doet, bv. "Op het dak, recht in de lens, wijst op 'isolatie' naar de platen".
   Bij een hook: veel ruimte boven het hoofd.
 - **Spreker + beeld erachter**: spreker links of rechts in beeld, en apart het beeld dat erachter komt.
@@ -123,21 +122,20 @@ Elk script heeft altijd:
   wat er gefilmd wordt, waar, en ±5 s. Bv. bij "de oude laag eraf, isolatie en een nieuwe dichting": "oude dakbedekking
   lostrekken (5 s) · isolatieplaat leggen (5 s) · dichting branden (5 s)". Nooit "sfeerbeelden", "b-roll van de werf" of
   stock. Alleen wat er op de locatie echt is; weet je het niet, vraag het.
-- **Niets filmen** in de scripts voor aanbod en oproep: "algemene opname". Ze worden één keer opgenomen (spreker recht in
-  de lens, wijst bij de oproep naar onder; de calculator komt over het scherm).
+- **Oproep**: spreker recht in de lens, wijst naar onder; de calculator komt over het scherm.
 
 **Controle vóór je oplevert** (zeg het resultaat in één regel per script):
 1. Is het nieuw? Vergelijk invalshoek, hooks en body met alle scripts uit stap 3, ook de eerder gebruikte. Lijkt het op
    een bestaand script: zeg op welk (bv. "lijkt op S4, eerder gebruikt") en schrijf een ander.
 2. Is er één prijsvraag met "in 2 minuten" en één twijfelvraag die doet stoppen met scrollen?
-3. **Past de body bij de hook?** Lees per hook de hele video hardop. Schrijf in één zin welk antwoord punt 3 op de hook
+3. **Past de body bij de hook?** Lees per hook de hele video hardop. Schrijf in één zin welk antwoord T3 op de hook
    geeft. Kan je die zin niet schrijven, of past de body ook onder een heel andere hook, herschrijf de body.
-   Blijft de open loop open tot punt 3? Staat het aanbod voor seconde 10 en is de video hoogstens ±35 seconden?
+   Blijft de open loop open tot T3? Pakt T4 de hook terug? Staat het aanbod voor seconde 10 in beeld en is de video hoogstens ±35 seconden?
 4. Heeft elke hook en take een filminstructie, en toont elke b-roll wat er in die take gezegd wordt?
 
 Toon elk script in de chat als: titel en invalshoek · H1 en H2, elk met eigen lead en Filmen · een tabel Take | Tekst | Filmen · de
 feiten · de controleregel ("Nieuw ✓ · prijsvraag met 2 minuten ✓ · twijfelvraag ✓ · body beantwoordt de hook ✓ · open loop
-tot punt 3 ✓ · aanbod voor 10 s ✓ · filmen ✓"). Onder alle scripts samen: de
+tot T3 ✓ · slot pakt de hook terug ✓ · aanbod voor 10 s in beeld ✓ · filmen ✓"). Onder alle scripts samen: de
 **shootlijst per plek** (in de volgorde waarin de videograaf filmt), met de b-roll apart als lijstje.
 
 Bijsturen gebeurt in het gesprek ("hook 2 korter", "take 3 op de werf").
@@ -183,6 +181,6 @@ Een door de klant goedgekeurd script wordt nooit vervangen: wil men toch iets an
 ## Schrijven
 
 Volg `references/stijl.md`. In het kort: open met de vraag die de klant zelf stelt (nooit met "Ik ben…", de firmanaam,
-het oprichtingsjaar of "vandaag staan we…"), hou het antwoord open tot punt 3, je/jij/jouw, korte zinnen in verzorgde Vlaamse
+het oprichtingsjaar of "vandaag staan we…"), hou het antwoord open tot T3, je/jij/jouw, korte zinnen in verzorgde Vlaamse
 spreektaal, geen superlatieven of uitroeptekens, sluit af met één oproep met "hieronder". Lengte: hook ±13 woorden,
 het hele script ±95-110 woorden (±35 s).
